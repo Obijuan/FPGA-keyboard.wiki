@@ -31,13 +31,19 @@ Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas de
 | **7**| | / (num) | : | C | Z | X | Pausa | ; | M | V | } | Shift | Ctrl | | Win | * (num) | Bloq num | Enter |
 | **8**| Alt Gr| Right | | | | | Left | | N | B | _ | | | | | - (num) | down | Space |
 
-Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre él. Está implementado mediante **4 capas**:
+Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre él. Está implementado mediante **4 capas**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-04.png)
 
+Empezando por la parte inferior, las capas son:
 
-(Dibujo conector): numeracion
+* **Capa 1**: PCB flexible, transparente. Contiene el contacto inferior (Determina el número de columna)
+* **Capa 2**: Acetato. Capa no conductora, que tiene agujeros en las zonas de los contactos
+* **Capa 3**: PCB Flexible, transparente. Contiene el contacto inferior (Número de fila)
+* **Capa 4**: Silicona flexible. Tiene partes planas y partes salientes en las zonas de los contactos. Estos tetones flexibles están huecos en el interior, y se deforman al pulsarse. Luego recuperan la forma original
+* **Capa 5**: Es el chásis del teclado, de plástico rígido
+* **Capa 6**: Teclas móviles, que pueden subir y bajar. Estan apoyadas sobre la silicona flexible
 
-(Tabla)
 
 ## Lectura teclas a bajo nivel: nivel pulsador
 
