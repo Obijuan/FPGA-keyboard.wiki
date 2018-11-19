@@ -12,7 +12,7 @@ Este es el teclado que se ha utilizado para las pruebas. Es un **teclado USB** d
 
 Se quitan los **tornillos de la parte inferior** (tiene 14 en total) y haciendo presión se quita la parte superior del teclado. En la parte inferior es donde está todo lo que necesitamos. En ella, en la esquina superior derecha está atornillada la electrónica. La desatornillamos y la sacamos. Cortamos un trozo de la parte superior para dejar hueco para sacar los cables hacia el exterior. Nos queda así:
 
-![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/temp-keyboard-dell-02.png)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-02.png)
 
 La parte importante es el **conector del PCB flexible**, que es el que contiene las **conexiones eléctricas con las teclas**. En esta imagen se muestra ampliado
 
