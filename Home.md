@@ -79,10 +79,10 @@ Para conectar los **pines** de los PCBs flexibles al exterior se ha utilizado el
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-08.jpg)
 
+Por la **cara superior** se ha pegado una **tira de 28 pines macho acodados**, y se han hecho las conexiones a las tiras metálicas anteriores. Con esto sacamos todas las **filas** y **columnas** hacia el exterior del teclado. Ahora ya podemos usar esos pines para conectar **cables hembra** y llevar las señales a la protoboard o directamente a la Icezum Alhambra
 
-Por la **cara superior** se ha pegado una **tira de 28 pines macho acodados**, y se han hecho las conexiones a las tiras metálicas anteriores. Con esto sacamos todas las **filas** y **columnas** hacia el exterior del teclado
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-09.jpg)
 
-(Foto)
 
 ## Lectura teclas a bajo nivel: nivel pulsador
 
