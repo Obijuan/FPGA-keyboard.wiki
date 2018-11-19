@@ -109,7 +109,7 @@ El **circuito en la FPGA** usa **dos pulsadores**, uno para mover el **LED** hac
 
 Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan los pulsadores internos de la **Icezum Alhambra**, y luego se repite lo mismo pero con las teclas **F11** y **DEL** del **teclado tuneado**
 
-(Vídeo youtube)
+[![Click to see the youtube video](http://img.youtube.com/vi//0.jpg)]()
 
 ## TODO: Pruebas lectura de la matriz de teclas
 
