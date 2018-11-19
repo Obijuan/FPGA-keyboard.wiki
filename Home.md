@@ -16,8 +16,14 @@ Se quitan los **tornillos de la parte inferior** (tiene 14 en total) y haciendo 
 
 La parte importante es el **conector del PCB flexible**, que es el que contiene las **conexiones eléctricas con las teclas**. En esta imagen se muestra ampliado. En total tiene **29 contactos**. El de la izquierda es **GND**, y **NO** lo usaremos. Los **8** siguientes se corresponden con las **Filas** y los **18** restantes con las **columnas**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-03.png)
 
-(Foto abierto): Conector de 8 + 18 pines (26 + masa)
+Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas dentro de un **matriz de 8 x 18**. Mirando las conexiones de los dos PCBs flexibles que tiene, y usando un polímetro para medir la continuidad de las señales, se ha obtenido la disposición de las teclas en la matriz:
+
+|   |   C1  |  C2  |  C3  |  C4  |  C5  |  C6 |  C7  | C8  | C9 | C10 | C11 | C12 | C13 | C14 | C15 | C16 | C17 | C18 |
+|---|-------|------|------|------|------|-----|------|-----|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
+F1 |        |      |      |       |      |     |     |     |    |     |     |     |      |    |      |     |     |    |
+
 
 (Dibujo conector): numeracion
 
