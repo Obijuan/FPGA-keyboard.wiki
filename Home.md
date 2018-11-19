@@ -84,6 +84,10 @@ Por la **cara superior** se ha pegado una **tira de 28 pines macho acodados**, y
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-09.jpg)
 
+Y así es como queda el **frontal del teclado**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-10.jpg)
+
 
 ## Lectura teclas a bajo nivel: nivel pulsador
 
