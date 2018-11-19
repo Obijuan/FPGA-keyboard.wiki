@@ -1,10 +1,12 @@
-# Contenido
 
-* [Ingeniería inversa de un teclado de PC]()
 
 # Ingeniería inversa de un teclado de PC
 
+## Contenido
 
+* [Introducción]()
+
+## Introducción
 
 * **Objetivo**: Entender cómo funciona un teclado al más bajo nivel, para poder realizar un **controlador de teclado** desde cero, con la FPGA. Por el mero hecho de aprender
 
