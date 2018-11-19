@@ -10,6 +10,7 @@ Notas sobre la ingeniería inversa realizada sobre un teclado DELL de 105 teclas
 * [Teclado Dell de 105 teclas, en Español](#teclado-dell-de-105-teclas-en-espa%C3%B1ol)
   * [Principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
   * [Circuito eléctrico](#circuito-el%C3%A9ctrico)
+  * [Conexión al exterior](#conexi%C3%B3n-al-exterior)
 
 ## Introducción
 
