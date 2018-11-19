@@ -31,6 +31,10 @@ Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas de
 | **7**| | / (num) | : | C | Z | X | Pausa | ; | M | V | } | Shift | Ctrl | | Win | * (num) | Bloq num | Enter |
 | **8**| Alt Gr| Right | | | | | Left | | N | B | _ | | | | | - (num) | down | Space |
 
+Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre él. Está implementado mediante **4 capas**:
+
+
+
 (Dibujo conector): numeracion
 
 (Tabla)
