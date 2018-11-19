@@ -20,11 +20,14 @@ La parte importante es el **conector del PCB flexible**, que es el que contiene 
 
 Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas dentro de un **matriz de 8 x 18**. Mirando las conexiones de los dos PCBs flexibles que tiene, y usando un polímetro para medir la continuidad de las señales, se ha obtenido la **disposición de las teclas en la matriz**:
 
-|   |   C1  |  C2  |  C3  |  C4  |  C5  |  C6 |  C7  | C8  | C9 | C10 | C11 | C12 | C13 | C14 | C15 | C16 | C17 | C18 |
+| Fila  |   C1  |  C2  |  C3  |  C4  |  C5  |  C6 |  C7  | C8  | C9 | C10 | C11 | C12 | C13 | C14 | C15 | C16 | C17 | C18 |
 |---|-------|------|------|------|------|-----|------|-----|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-**F1** |        | Insert | F8 | F2   | ª    | F1  |Inicio| ¿   |  6 |  5  | ?   |     | Ctrl|    |      | Supr|Re Pag| F9    |
-| **F2**| Impr pant | F12|  9 | 3    |  1   |  2  | Fin  | 8   |  7 |  4  | 0   |     |     |    |      | Av Pag| F11 | F10 |
-| **F3**| Alt | 0 (Num) |  | F4 | ESC  | <  | Up  | F6   |  H  |  G |  {  |     |     |     |    | . (num) |   | F5 |
+**1** |        | Insert | F8 | F2   | ª    | F1  |Inicio| ¿   |  6 |  5  | ?   |     | Ctrl|    |      | Supr|Re Pag| F9    |
+| **2**| Impr pant | F12|  9 | 3    |  1   |  2  | Fin  | 8   |  7 |  4  | 0   |     |     |    |      | Av Pag| F11 | F10 |
+| **3**| Alt | 0 (Num) |  | F4 | ESC  | <  | Up  | F6   |  H  |  G |  {  |     |     |     |    | . (num) |   | F5 |
+| **4**| 5 (num) | F7 | F3 | TAB | Bloq May | | * | Y | T | [ | Shift | | | | 6 (num)| 4(num)| DEL |
+
+
 
 (Dibujo conector): numeracion
 
