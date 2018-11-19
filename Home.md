@@ -58,7 +58,7 @@ El principio de funcionamiento es el mismo que el de los pulsadores típicos: **
 
 Las teclas están colocadas en forma de **matriz** de **8 filas** y **18 columnas**
 
-(Dibujo)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-07.png)
 
 
 ## Lectura teclas a bajo nivel: nivel pulsador
