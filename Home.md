@@ -2,12 +2,19 @@
 
 * **Objetivo**: Entender cómo funciona un teclado al más bajo nivel, para poder realizar un **controlador de teclado** desde cero, con la FPGA. Por el mero hecho de aprender
 
+* Esta **NO es una documentación exhaustiva**. Simplemente se muestran algunos de los resultados conseguidos, y pasos intermedios, pero NO es una guía ni un tutorial de cómo realizarlo (se hará en el futuro)
+
 ## Teclado DELL de 105 teclas, en Español
 
 Este es el teclado que se ha utilizado para las pruebas. Es un **teclado USB** de **105 teclas**, de la marca DELL
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-01.jpg)
 
+Se quitan los **tornillos de la parte inferior** (tiene 14 en total) y haciendo presión se quita la parte superior del teclado. En la parte inferior es donde está todo lo que necesitamos. En ella, en la esquina superior derecha está atornillada la electrónica. La desatornillamos y la sacamos. Cortamos un trozo de la parte superior para dejar hueco para sacar los cables hacia el exterior. Nos queda así:
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/temp-keyboard-dell-02.png)
+
+La parte importante es el **conector del PCB flexible**, que es el que contiene las **conexiones eléctricas con las teclas**. En esta imagen se muestra ampliado
 
 
 (Foto abierto): Conector de 8 + 18 pines (26 + masa)
