@@ -52,6 +52,10 @@ En este dibujo se muestra la sección cuando la **tecla no está pulsada**, y lo
 
 ## Circuito eléctrico
 
+El principio de funcionamiento es el mismo que el de los pulsadores típicos: **contacto de dos partes conductoras** al apretar la tecla. Por tanto, se modela eléctricamente como un pulsador que tiene dos cables. Uno es el de la **fila** y el otro de la **columna**
+
+(Dibujo)
+
 
 ## Lectura teclas a bajo nivel: nivel pulsador
 
