@@ -12,6 +12,7 @@ Notas sobre la ingeniería inversa realizada sobre un teclado DELL de 105 teclas
   * [Circuito eléctrico](#circuito-el%C3%A9ctrico)
   * [Conexión al exterior](#conexi%C3%B3n-al-exterior)
 * [Pruebas de lectura con la FPGA](#pruebas-de-lectura-con-la-fpga)
+  * [Pruebaa 1: Teclas como pulsadores](#prueba-1-teclas-como-pulsadores)
 
 ## Introducción
 
