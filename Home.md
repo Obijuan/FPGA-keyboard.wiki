@@ -2,9 +2,11 @@
 
 # Ingeniería inversa de un teclado de PC
 
+Notas sobre la ingeniería inversa realizada sobre un teclado DELL de 105 teclas
+
 ## Contenido
 
-* [Introducción]()
+* [Introducción](https://github.com/Obijuan/FPGA-keyboard/wiki#introducci%C3%B3n)
 
 ## Introducción
 
