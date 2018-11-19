@@ -14,7 +14,7 @@ Se quitan los **tornillos de la parte inferior** (tiene 14 en total) y haciendo 
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-02.png)
 
-La parte importante es el **conector del PCB flexible**, que es el que contiene las **conexiones eléctricas con las teclas**. En esta imagen se muestra ampliado
+La parte importante es el **conector del PCB flexible**, que es el que contiene las **conexiones eléctricas con las teclas**. En esta imagen se muestra ampliado. En total tiene **29 contactos**. El de la izquierda es **GND**, y **NO** lo usaremos. Los **8** siguientes se corresponden con las **Filas** y los **18** restantes con las **columnas**
 
 
 (Foto abierto): Conector de 8 + 18 pines (26 + masa)
