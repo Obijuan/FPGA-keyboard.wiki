@@ -18,11 +18,11 @@ La parte importante es el **conector del PCB flexible**, que es el que contiene 
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-03.png)
 
-Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas dentro de un **matriz de 8 x 18**. Mirando las conexiones de los dos PCBs flexibles que tiene, y usando un polímetro para medir la continuidad de las señales, se ha obtenido la disposición de las teclas en la matriz:
+Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas dentro de un **matriz de 8 x 18**. Mirando las conexiones de los dos PCBs flexibles que tiene, y usando un polímetro para medir la continuidad de las señales, se ha obtenido la **disposición de las teclas en la matriz**:
 
 |   |   C1  |  C2  |  C3  |  C4  |  C5  |  C6 |  C7  | C8  | C9 | C10 | C11 | C12 | C13 | C14 | C15 | C16 | C17 | C18 |
 |---|-------|------|------|------|------|-----|------|-----|----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
-F1 |        |      |      |       |      |     |     |     |    |     |     |     |      |    |      |     |     |    |
+F1 |        | Insert | F8 | F2   | ª    | F1  |Inicio| ¿   |  6 |  5  | ?   |     | Ctrl|    |      | Supr|Re Pag| F9    |
 
 
 (Dibujo conector): numeracion
