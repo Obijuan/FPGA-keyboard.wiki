@@ -11,6 +11,7 @@ Notas sobre la ingeniería inversa realizada sobre un teclado DELL de 105 teclas
   * [Principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
   * [Circuito eléctrico](#circuito-el%C3%A9ctrico)
   * [Conexión al exterior](#conexi%C3%B3n-al-exterior)
+* [Pruebas de lectura con la FPGA]()
 
 ## Introducción
 
@@ -88,6 +89,7 @@ Y así es como queda el **frontal del teclado**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-10.jpg)
 
+## Pruebas de lectura con la FPGA
 
 ## Lectura teclas a bajo nivel: nivel pulsador
 
