@@ -31,6 +31,8 @@ Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas de
 | **7**| | / (num) | : | C | Z | X | Pausa | ; | M | V | } | Shift | Ctrl | | Win | * (num) | Bloq num | Enter |
 | **8**| Alt Gr| Right | | | | | Left | | N | B | _ | | | | | - (num) | down | Space |
 
+## Principio de funcionamiento
+
 Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre él. Está implementado mediante **4 capas**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-04.png)
@@ -46,7 +48,9 @@ Empezando por la parte inferior, las **capas** son:
 
 En este dibujo se muestra la sección cuando la **tecla no está pulsada**, y lo que ocurre cuándo se pulsa: El tetón de silicona se **deforma** y ejerce **presión** sobre el **contacto superior** del PCB flexible empujándolo a traváes del agujero del acetato hasta tocar con el **contacto inferior**
 
-(Dibujo)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-05.png)
+
+## Circuito eléctrico
 
 
 ## Lectura teclas a bajo nivel: nivel pulsador
