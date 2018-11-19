@@ -11,7 +11,7 @@ Notas sobre la ingeniería inversa realizada sobre un teclado DELL de 105 teclas
   * [Principio de funcionamiento](https://github.com/Obijuan/FPGA-keyboard/wiki#principio-de-funcionamiento)
   * [Circuito eléctrico](#circuito-el%C3%A9ctrico)
   * [Conexión al exterior](#conexi%C3%B3n-al-exterior)
-* [Pruebas de lectura con la FPGA]()
+* [Pruebas de lectura con la FPGA](#pruebas-de-lectura-con-la-fpga)
 
 ## Introducción
 
@@ -91,5 +91,15 @@ Y así es como queda el **frontal del teclado**
 
 ## Pruebas de lectura con la FPGA
 
-## Lectura teclas a bajo nivel: nivel pulsador
+Las pruebas las haremos a diferentes nivel. En el nivel más bajo tenemos que las teclas son simples pulsadores
+
+### Prueba 1: Teclas como pulsadores
+
+Haremos un circuito de pruebas para conectar **dos teclas** a la **FPGA**, como si fuesen **pulsadores externos corrientes**.  Los conectaremos a las entradas D13 y D12, como se indica en el [Tutorial 12: Interruptores y pulsadores externos](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/wiki/Video-12:-Interruptores-y-pulsadores-externos)
+
+Cada tecla tiene **dos cables**, uno de la fila y otro de la columna (pero da igual la polaridad). Un cable lo conectamos a una resistencia de **Pull-down** menor de 2K y a la entrada de la FPGA. El otro cable lo conectamos a 5v
+
+El **montaje** se muestra a continuación. Se ha utilizado una protoboard para las conexiones:
+
+![]()
 
