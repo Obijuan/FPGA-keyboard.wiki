@@ -77,9 +77,10 @@ Las teclas están colocadas en forma de **matriz** de **8 filas** y **18 columna
 
 Para conectar los **pines** de los PCBs flexibles al exterior se ha utilizado el propio PCB que tenía originalmente al que se le han quitado todos los componentes discretos que tenía. Sobre las conexiones que había se han colocado tiras metálicas, que van pegadas sobre las originales:
 
-(Foto)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-08.jpg)
 
-Por la cara superior se ha pegado una tira de 28 pines, y se han hecho las conexiones a las tiras metálicas anteriores. Con esto sacamos todas las filas y columnas hacia el exterior del teclado
+
+Por la **cara superior** se ha pegado una **tira de 28 pines macho acodados**, y se han hecho las conexiones a las tiras metálicas anteriores. Con esto sacamos todas las **filas** y **columnas** hacia el exterior del teclado
 
 (Foto)
 
