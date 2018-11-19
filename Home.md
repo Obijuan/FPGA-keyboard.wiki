@@ -25,7 +25,7 @@ Se trata de un **teclado matricial**, cuyas **105** teclas están organizadas de
 **1** |        | Insert | F8 | F2   | ª    | F1  |Inicio| ¿   |  6 |  5  | ?   |     | Ctrl|    |      | Supr|Re Pag| F9    |
 | **2**| Impr pant | F12|  9 | 3    |  1   |  2  | Fin  | 8   |  7 |  4  | 0   |     |     |    |      | Av Pag| F11 | F10 |
 | **3**| Alt | 0 (Num) |  | F4 | ESC  | <  | Up  | F6   |  H  |  G |  {  |     |     |     |    | . (num) |   | F5 |
-| **4**| 5 (num) | F7 | F3 | TAB | Bloq May | | * | Y | T | [ | Shift | | | | 6 (num)| 4(num)| DEL |
+| **4**|  | 5 (num) | F7 | F3 | TAB | Bloq May | | * | Y | T | [ | Shift | | | | 6 (num)| 4(num)| DEL |
 
 
 
