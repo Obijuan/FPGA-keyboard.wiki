@@ -99,7 +99,18 @@ Haremos un circuito de pruebas para conectar **dos teclas** a la **FPGA**, como 
 
 Cada tecla tiene **dos cables**, uno de la fila y otro de la columna (pero da igual la polaridad). Un cable lo conectamos a una resistencia de **Pull-down** menor de 2K y a la entrada de la FPGA. El otro cable lo conectamos a 5v
 
-El **montaje** se muestra a continuación. Se ha utilizado una protoboard para las conexiones:
+El **montaje** se muestra a continuación. Se ha utilizado una protoboard para las conexiones.Las teclas usasas son el F11 (fila 2, columna 17) y la tecla DEL (fila 4, columna 18)
 
-![]()
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-11.jpg)
+
+El **circuito en la FPGA** usa **dos pulsadores**, uno para mover el **LED** hacia arriba y el otro hacia abajo. Esto se hace bien con los pulsadores SW1 y SW2, o bien con las teclas, que están conectadas en paralelo a los pulsadores anteriores. Además, se emite un pitido cuando se aprieta alguno de los pulsadores
+
+(Circuito fpga)
+
+Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan los pulsadores internos de la **Icezum Alhambra**, y luego se repite lo mismo pero con las teclas **F11** y **DEL** del **teclado tuneado**
+
+(Vídeo youtube)
+
+## TODO: Pruebas lectura de la matriz de teclas
+
 
