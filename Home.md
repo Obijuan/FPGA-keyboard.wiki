@@ -35,7 +35,7 @@ Cada **tecla** es un simple **contacto** que se cierra al **presionar** sobre é
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-04.png)
 
-Empezando por la parte inferior, las capas son:
+Empezando por la parte inferior, las **capas** son:
 
 * **Capa 1**: PCB flexible, transparente. Contiene el contacto inferior (Determina el número de columna)
 * **Capa 2**: Acetato. Capa no conductora, que tiene agujeros en las zonas de los contactos
@@ -43,6 +43,10 @@ Empezando por la parte inferior, las capas son:
 * **Capa 4**: Silicona flexible. Tiene partes planas y partes salientes en las zonas de los contactos. Estos tetones flexibles están huecos en el interior, y se deforman al pulsarse. Luego recuperan la forma original
 * **Capa 5**: Es el chásis del teclado, de plástico rígido
 * **Capa 6**: Teclas móviles, que pueden subir y bajar. Estan apoyadas sobre la silicona flexible
+
+En este dibujo se muestra la sección cuando la **tecla no está pulsada**, y lo que ocurre cuándo se pulsa: El tetón de silicona se **deforma** y ejerce **presión** sobre el **contacto superior** del PCB flexible empujándolo a traváes del agujero del acetato hasta tocar con el **contacto inferior**
+
+(Dibujo)
 
 
 ## Lectura teclas a bajo nivel: nivel pulsador
