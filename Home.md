@@ -54,6 +54,10 @@ En este dibujo se muestra la sección cuando la **tecla no está pulsada**, y lo
 
 El principio de funcionamiento es el mismo que el de los pulsadores típicos: **contacto de dos partes conductoras** al apretar la tecla. Por tanto, se modela eléctricamente como un pulsador que tiene dos cables. Uno es el de la **fila** y el otro de la **columna**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/keyboard-dell-06.png)
+
+Las teclas están colocadas en forma de **matriz** de **8 filas** y **18 columnas**
+
 (Dibujo)
 
 
