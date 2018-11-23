@@ -116,10 +116,10 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 # Teclado multimedia DELL
 
-| Fila | C1  |  C2      |  C3      |  C4        |  C5  |     C6     |   C7     |  C8  |   C9    |  C10 |
+| Fila | C1  |  C2      |  C3      |  C4        |  C5  |     C6     |   C7     |  C8  |   C9    |  C10 |  
 |------|-----|----------|----------|------------|------|------------|----------|------|---------|------|
-|  1   | xxx | Alt Gr   |  - (num) | Cursor <-- | xxx  | Cursor --> | Cursor Dw| xxx  |         |  B   |
-|  2   | xxx | xxx      |  * (num) | Pausa      | Win R| / (num)    | Bloq num | C    | Shift R |  V   |
+|  1   | xxx | Alt Gr   |  - (num) | Cursor <-- | xxx  | Cursor --> | Cursor Dw| xxx  |         |  B   | 
+|  2   | xxx | xxx      |  * (num) | Pausa      | Win R| / (num)    | Bloq num | C    | Shift R |  V   |  
 |  3   | xxx | Alt      |  . (num) | Cursor up  | xxxx | 0 (num)    | xxx      | F4   |         |  G   |
 |  4   | xxx | Bloq Desp|  9 (num) | + (num)    | xxx  | 8 (num)    | 7 (num)  | E    |         |  R   |
 |  5   | xxx | xxx      |  6 (num) |  xxx       | xxx  | 5 (num)    | 4 (num)  | F3   | Shift L |  T   |
@@ -127,5 +127,14 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  7   | xxx | xxx      |  3 (num) | Intro (num)| xxx  | 2 (num)    | 1 (num)  | D    |         |  F   |
 |  8   | xxx | xxx      |  Re Pag  | Inicio     | xxx  | Insert     | Supr     | F2   |         |  5   |
 
-
+| Fila | C11  |  C12    |  C13     |  C14       |  C15 |    C16     |   C17    |  C18 |   C19   |  C20 | 
+|------|-----|----------|----------|------------|------|------------|----------|------|---------|------|
+|  1   |  N  |          | 
+|  2   |  M  |   ;      | 
+|  3   | *** |  F6      |  
+|  4   | 
+|  5   |
+|  6   |  
+|  7   | 
+|  8   |  
 
