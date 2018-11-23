@@ -118,5 +118,9 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 | Fila | C1  |  C2  |  C3 |
 |------|-----|------|-----|
-|      |     |      |  - (num) |
+|  1   |     |      |  - (num) |
+|  2   |     |      |  * (num) |
+|  3   |     |      |  . (num) |
+
+
 
