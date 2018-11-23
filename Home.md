@@ -129,12 +129,12 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 | Fila | C11 |  C12 | C13 |  C14  |  C15 | C16 | C17 |  C18 |  C19  |      C20       | 
 |------|-----|------|-----|-------|------|-----|-----|------|-------|----------------|
-|  1   |  N  |      |     |  _    | Space|     |     |      | xxxx  | Teclado (esp)  |
+|  1   |  N  |      | xxx |  _    | Space|     |     |      | xxxx  | Teclado (esp)  |
 |  2   |  M  |   ;  |  :  |  }    | Enter|  X  |  Z  | xxx  | xxxx  | Pantalla (esp) |
 |  3   |  H  |  F6  | xxx |  ***  |      |  <  | ESC | xxx  |
 |  4   |  U  |  I   |  O  |
-|  5   |  Y  |  *   |
-|  6   |  7  |  8   |
-|  7   |  J  |  K   |
-|  8   |  6  |  ¿   |
+|  5   |  Y  |  *   |  F7 |
+|  6   |  7  |  8   |  9  |
+|  7   |  J  |  K   |  L  |
+|  8   |  6  |  ¿   |  F8 |
 
