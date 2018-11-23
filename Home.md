@@ -116,16 +116,16 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 # Teclado multimedia DELL
 
-| Fila | C1  |  C2      |  C3      |  C4        |  C5  |     C6     |   C7  |
-|------|-----|----------|----------|------------|------|------------|-------|
-|  1   | xxx | Alt Gr   |  - (num) | Cursor <-- | xxx  | Cursor --> |
-|  2   | xxx | xxx      |  * (num) | Pausa      | Win R| / (num)    |
-|  3   | xxx | Alt      |  . (num) | Cursor up  | xxxx | 0 (num)    |
-|  4   | xxx | Bloq Desp|  9 (num) | + (num)    | xxx  | 8 (num)    |
-|  5   | xxx | xxx      |  6 (num) |  xxx       | xxx  | 5 (num)    | 
-|  6   | xxx | Impr pant|  Av Pag  | Fin        | xxx  | F12 (num)  |
-|  7   | xxx | xxx      |  3 (num) | Intro (num)| xxx  | 2 (num)    |
-|  8   | xxx | xxx      |  Re Pag  | Inicio     | xxx  | Insert     |
+| Fila | C1  |  C2      |  C3      |  C4        |  C5  |     C6     |   C7     |  C8  |
+|------|-----|----------|----------|------------|------|------------|----------|------|
+|  1   | xxx | Alt Gr   |  - (num) | Cursor <-- | xxx  | Cursor --> | Cursor Dw| 
+|  2   | xxx | xxx      |  * (num) | Pausa      | Win R| / (num)    | Bloq num |
+|  3   | xxx | Alt      |  . (num) | Cursor up  | xxxx | 0 (num)    | xxx      |
+|  4   | xxx | Bloq Desp|  9 (num) | + (num)    | xxx  | 8 (num)    | 7 (num)  |
+|  5   | xxx | xxx      |  6 (num) |  xxx       | xxx  | 5 (num)    | 4 (num)  |
+|  6   | xxx | Impr pant|  Av Pag  | Fin        | xxx  | F12 (num)  | F11      |
+|  7   | xxx | xxx      |  3 (num) | Intro (num)| xxx  | 2 (num)    | 1 (num)  |
+|  8   | xxx | xxx      |  Re Pag  | Inicio     | xxx  | Insert     | Supr     |
 
 
 
