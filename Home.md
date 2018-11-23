@@ -130,8 +130,8 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 | Fila | C11  |  C12    | C13 |  C14  |  C15 | C16 | C17 |  C18 |   C19   |  C20 | 
 |------|-----|----------|-----|-------|------|-----|-----|------|---------|------|
 |  1   |  N  |          |     |  _    | Space|     |     | 
-|  2   |  M  |   ;      |  :  |  }    | Enter|  X  |  Z  |
-|  3   | *** |  F6      | xxx |  ***  |      |  <  | ESC |
+|  2   |  M  |   ;      |  :  |  }    | Enter|  X  |  Z  | xxx  |
+|  3   | *** |  F6      | xxx |  ***  |      |  <  | ESC | xxx  |
 |  4   | *** |  ***     |  O  |
 |  5   |
 |  6   |  
