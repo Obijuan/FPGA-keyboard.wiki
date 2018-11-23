@@ -127,14 +127,14 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  7   | xxx | xxx      |  3 (num) | Intro (num)| xxx  | 2 (num)    | 1 (num)  | D    |         |  F   |
 |  8   | xxx | xxx      |  Re Pag  | Inicio     | xxx  | Insert     | Supr     | F2   |         |  5   |
 
-| Fila | C11  |  C12    | C13 |  C14  |  C15 | C16 | C17 |  C18 |  C19  |      C20       | 
+| Fila | C11 |  C12    | C13 |  C14  |  C15 | C16 | C17 |  C18 |  C19  |      C20       | 
 |------|-----|----------|-----|-------|------|-----|-----|------|-------|----------------|
 |  1   |  N  |          |     |  _    | Space|     |     |      | xxxx  | Teclado (esp)  |
 |  2   |  M  |   ;      |  :  |  }    | Enter|  X  |  Z  | xxx  | xxxx  | Pantalla (esp) |
-|  3   | *** |  F6      | xxx |  ***  |      |  <  | ESC | xxx  |
-|  4   | *** |  ***     |  O  |
-|  5   |
-|  6   |  
-|  7   | 
-|  8   |  
+|  3   |  H  |  F6      | xxx |  ***  |      |  <  | ESC | xxx  |
+|  4   |  U  |  ***     |  O  |
+|  5   |  Y  |
+|  6   |  7  |
+|  7   |  J  |
+|  8   |  6  |
 
