@@ -114,4 +114,8 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 ## TODO: Pruebas lectura de la matriz de teclas
 
+# Teclado multimedia DELL
 
+| Fila | C1  |  C2  |  C3 |
+|------|-----|------|-----|
+|      |     |      |  - num |
