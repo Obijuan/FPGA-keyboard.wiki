@@ -116,16 +116,16 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 # Teclado multimedia DELL
 
-| Fila | C1  |  C2  |  C3      |
-|------|-----|------|----------|
-|  1   | xxx |      |  - (num) |
-|  2   | xxx |      |  * (num) |
-|  3   | xxx |      |  . (num) |
-|  4   | xxx |      |  9 (num) |
-|  5   | xxx |      |  6 (num) |
-|  6   | xxx |      |  Av Pag  |
-|  7   | xxx |      |  3 (num) |
-|  8   | xxx |      |  Re Pag  | 
+| Fila | C1  |  C2      |  C3      |  C4  |
+|------|-----|----------|----------|------|
+|  1   | xxx | Alt Gr   |  - (num) | 
+|  2   | xxx | xxx      |  * (num) |
+|  3   | xxx | Alt      |  . (num) |
+|  4   | xxx | Bloq Desp|  9 (num) |
+|  5   | xxx | xxx      |  6 (num) |
+|  6   | xxx | Impr pant|  Av Pag  |
+|  7   | xxx | xxx      |  3 (num) |
+|  8   | xxx | xxx      |  Re Pag  | 
 
 
 
