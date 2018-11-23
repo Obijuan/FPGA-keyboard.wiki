@@ -121,6 +121,11 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  1   |     |      |  - (num) |
 |  2   |     |      |  * (num) |
 |  3   |     |      |  . (num) |
+|  4   |     |      |  9 (num) |
+|  5   |     |      |  6 (num) |
+|  6   |     |      |  Av Pag  |
+|  7   |     |      |  3 (num) |
+|  8   |     |      |  Re Pag  | 
 
 
 
