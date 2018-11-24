@@ -132,10 +132,10 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |------|-----|------|-----|------|------|-----------|-----|------|-------|----------------|
 |  1   |  N  |      | xxx |  _   | Space|  xxxx     |     |      | xxxx  | Teclado (esp)  |
 |  2   |  M  |   ;  |  :  |  }   | Enter|  X        |  Z  | xxx  | xxxx  | Pantalla (esp) |
-|  3   |  H  |  F6  | xxx |  {   |      |  <        | ESC | xxx  |
-|  4   |  U  |  I   |  O  |  P   |      |  W        | Q   |
-|  5   |  Y  |  *   |  F7 |  [   |      |  Bloq May | Tab |
-|  6   |  7  |  8   |  9  |  0   |      |  2        | 1   |
-|  7   |  J  |  K   |  L  |  Ñ   |      |  S        | A   |
-|  8   |  6  |  ¿   |  F8 |  ?   |      |  F1       |  ª  | 
+|  3   |  H  |  F6  | xxx |  {   |  F5  |  <        | ESC | xxx  |
+|  4   |  U  |  I   |  O  |  P   |  xxx |  W        | Q   |
+|  5   |  Y  |  *   |  F7 |  [   |  DEL |  Bloq May | Tab |
+|  6   |  7  |  8   |  9  |  0   |  F10 |  2        | 1   |
+|  7   |  J  |  K   |  L  |  Ñ   |  xxx |  S        | A   |
+|  8   |  6  |  ¿   |  F8 |  ?   |   F9 |  F1       |  ª  | 
 
