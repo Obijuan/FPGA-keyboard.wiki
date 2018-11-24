@@ -133,9 +133,9 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  1   |  N  |      | xxx |  _   | Space|  xxxx     |     |      | xxxx  | Teclado (esp)  |
 |  2   |  M  |   ;  |  :  |  }   | Enter|  X        |  Z  | xxx  | xxxx  | Pantalla (esp) |
 |  3   |  H  |  F6  | xxx |  {   |      |  <        | ESC | xxx  |
-|  4   |  U  |  I   |  O  |  P   |      |  W        |
-|  5   |  Y  |  *   |  F7 |  [   |      |  Bloq May |
-|  6   |  7  |  8   |  9  |  0   |      |  2        |
-|  7   |  J  |  K   |  L  |  Ñ   |      |  S        |
-|  8   |  6  |  ¿   |  F8 |  ?   |      |  F1       |
+|  4   |  U  |  I   |  O  |  P   |      |  W        | Q   |
+|  5   |  Y  |  *   |  F7 |  [   |      |  Bloq May | Tab |
+|  6   |  7  |  8   |  9  |  0   |      |  2        | 1   |
+|  7   |  J  |  K   |  L  |  Ñ   |      |  S        | A   |
+|  8   |  6  |  ¿   |  F8 |  ?   |      |  F1       |  ª  | 
 
