@@ -127,14 +127,14 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  7   | xxx | xxx      |  3 (num) | Intro (num)| xxx  | 2 (num)    | 1 (num)  | D    |         |  F   |
 |  8   | xxx | xxx      |  Re Pag  | Inicio     | xxx  | Insert     | Supr     | F2   |         |  5   |
 
-| Fila | C11 |  C12 | C13 |  C14 |  C15 | C16 | C17 |  C18 |  C19  |      C20       | 
-|------|-----|------|-----|------|------|-----|-----|------|-------|----------------|
-|  1   |  N  |      | xxx |  _   | Space|     |     |      | xxxx  | Teclado (esp)  |
-|  2   |  M  |   ;  |  :  |  }   | Enter|  X  |  Z  | xxx  | xxxx  | Pantalla (esp) |
-|  3   |  H  |  F6  | xxx |  {   |      |  <  | ESC | xxx  |
-|  4   |  U  |  I   |  O  |  P   |
-|  5   |  Y  |  *   |  F7 |  [   |
-|  6   |  7  |  8   |  9  |  0   |
-|  7   |  J  |  K   |  L  |  Ñ   |
-|  8   |  6  |  ¿   |  F8 |  ?   |
+| Fila | C11 |  C12 | C13 |  C14 |  C15 |    C16    | C17 |  C18 |  C19  |      C20       | 
+|------|-----|------|-----|------|------|-----------|-----|------|-------|----------------|
+|  1   |  N  |      | xxx |  _   | Space|  xxxx     |     |      | xxxx  | Teclado (esp)  |
+|  2   |  M  |   ;  |  :  |  }   | Enter|  X        |  Z  | xxx  | xxxx  | Pantalla (esp) |
+|  3   |  H  |  F6  | xxx |  {   |      |  <        | ESC | xxx  |
+|  4   |  U  |  I   |  O  |  P   |      |  W        |
+|  5   |  Y  |  *   |  F7 |  [   |      |  Bloq May |
+|  6   |  7  |  8   |  9  |  0   |      |  2        |
+|  7   |  J  |  K   |  L  |  Ñ   |      |  S        |
+|  8   |  6  |  ¿   |  F8 |  ?   |      |  F1       |
 
