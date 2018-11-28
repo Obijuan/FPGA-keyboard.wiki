@@ -145,3 +145,4 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 
 * distribuidor sparkfun españa: https://www.electan.com/contact_us.php
 
+* https://www.sparkfun.com/products/7836  Goma con fondo contuctor, para hacer botones
