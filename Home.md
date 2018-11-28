@@ -139,3 +139,6 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 |  7   |  J  |  K   |  L  |  Ñ   |  xxx |  S        | A   | Win L|        |
 |  8   |  6  |  ¿   |  F8 |  ?   |   F9 |  F1       |  ª  |      | Ctrl L |
 
+# Enlaces
+
+* https://learn.sparkfun.com/tutorials/cherry-mx-switch-breakout-hookup-guide?_ga=2.192982125.1321615218.1543409556-438285007.1543409556
