@@ -142,3 +142,6 @@ Y en este **vídeo** se puede ver el sistema en funcionamiento. Primero se usan 
 # Enlaces
 
 * https://learn.sparkfun.com/tutorials/cherry-mx-switch-breakout-hookup-guide?_ga=2.192982125.1321615218.1543409556-438285007.1543409556
+
+* distribuidor sparkfun españa: https://www.electan.com/contact_us.php
+
