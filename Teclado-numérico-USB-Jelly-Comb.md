@@ -12,7 +12,7 @@ En la primera fase se usan los mismos nombres de pines que se pueden leer en la 
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-01.png)
 
-Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **6 columnas**
+Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **5 columnas** y un pin no usado (c13)
 
 
 |      |  C8 | C9  | C17 | C18 | C19 | 
