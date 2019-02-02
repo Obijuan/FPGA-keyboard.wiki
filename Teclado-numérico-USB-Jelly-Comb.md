@@ -8,6 +8,6 @@
 
 ## Fase 1
 
-En la primera fase se usan los mismos nombres de pines que se pueden leer en la serigrafía del PCB del interior
+En la primera fase se usan los mismos nombres de pines que se pueden leer en la *+serigrafía** del **PCB** del interior
 
 (FOTO)
