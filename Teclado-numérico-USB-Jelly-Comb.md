@@ -14,5 +14,8 @@ En la primera fase se usan los mismos nombres de pines que se pueden leer en la 
 
 Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **6 columnas**
 
+|  |  C8 | C9 | C17 | C18 | C19 | C13 |
+|--|-----|----|-----|-----|-----|-----|
+|R0|  7  |    |     |  9  |  8  |     |
 
 
