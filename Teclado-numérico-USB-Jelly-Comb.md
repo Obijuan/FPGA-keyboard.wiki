@@ -8,7 +8,11 @@
 
 ## Fase 1
 
-En la primera fase se usan los mismos nombres de pines que se pueden leer en la *+serigrafía** del **PCB** del interior
+En la primera fase se usan los mismos nombres de pines que se pueden leer en la **serigrafía** del **PCB** del interior
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-01.png)
+
+Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **6 columnas**
+
+
 
