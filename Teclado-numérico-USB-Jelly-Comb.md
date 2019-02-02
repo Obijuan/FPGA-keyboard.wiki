@@ -24,6 +24,7 @@ Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay 
 |**R4**|NumLo|     |     |  *  |  /  |     |
 |**R5**|     |     |     |  -  |     |     |
 
+
 La **matriz de conexionado** es así:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-02.png)
