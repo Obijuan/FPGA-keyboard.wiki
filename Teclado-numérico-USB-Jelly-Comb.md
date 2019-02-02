@@ -29,4 +29,8 @@ La **matriz de conexionado** es así:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-02.png)
 
+Matriz simplificada
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-03.png)
+
 
