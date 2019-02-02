@@ -6,3 +6,8 @@
 * Teclado numérico de 19 teclas
 * [Referencia en amazon](https://www.amazon.es/gp/product/B07CQGWNP2/ref=ppx_yo_dt_b_asin_title_o00__o00_s00?ie=UTF8&psc=1)
 
+## Fase 1
+
+En la primera fase se usan los mismos nombres de pines que se pueden leer en la serigrafía del PCB del interior
+
+(FOTO)
