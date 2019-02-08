@@ -1,5 +1,8 @@
+Notas sobre la ingeniería inversa del teclado numérico USB Jelly Comb
 
-(foto)
+## Contenido
+
+(Todo) 
 
 ## Caracterísicas
 
