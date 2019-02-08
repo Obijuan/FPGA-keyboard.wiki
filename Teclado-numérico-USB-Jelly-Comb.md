@@ -12,7 +12,7 @@
 
 El teclado tiene **4 tornillos** de estrella por la parte trasera
 
-(Foto)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-02.jpg)
 
 ## Fase 1
 
