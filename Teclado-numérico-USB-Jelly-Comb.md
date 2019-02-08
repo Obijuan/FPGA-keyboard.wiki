@@ -8,6 +8,12 @@
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-01.jpg)
 
+## Ingeniería inversa
+
+El teclado tiene **4 tornillos** de estrella por la parte trasera
+
+(Foto)
+
 ## Fase 1
 
 En la primera fase se usan los mismos nombres de pines que se pueden leer en la **serigrafía** del **PCB** del interior
