@@ -11,7 +11,6 @@ Notas sobre la ingeniería inversa del teclado numérico USB Jelly Comb
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-01.jpg)
 
 * **Cinta de cobre adhesiva de 50mm** ([Referencia en Bricogeek](https://tienda.bricogeek.com/accesorios-robotica/840-cinta-de-cobre-adhesiva-50mm-15-metros.html))
-
 * **Tira de 12 pines macho**
 
 ## Ingeniería inversa
