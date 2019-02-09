@@ -75,6 +75,10 @@ Lo **repetimos** con los demás contactos, salvo con el **C13** (Este contacto n
 
 Colocamos la **tira de pines** sobre la **cara superior**, para comprobar que los pines están alineados (más o menos) con las tiras de cobre. Lo hacemos directamente con las manos. En esta foto he colocado una pinza para sostener los pines mientras saco la foto :-)  (Pero la pinza no es necesaria)
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-16.jpg)
+
+No hace falta que esté perfectamente alineado, sino más o menos. Ahora usamos un poco de **loctite** u otro pegamento para **fijar la tira de pines a la placa**. Lo hechamos en la parte **negra** de los pines, que está en contacto con el **borde superior de la placa**
+
 (TODO)
 
 ## Fase 1
