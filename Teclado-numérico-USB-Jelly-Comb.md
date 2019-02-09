@@ -65,6 +65,10 @@ Lo doblamos y lo pegamos por la **cara superior** de la electrónica, pasando po
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-13.jpg)
 
+Ahora cortamos el **cobre sobrante**. Así es como queda por ambas caras.
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-14.png)
+
 (TODO)
 
 ## Fase 1
