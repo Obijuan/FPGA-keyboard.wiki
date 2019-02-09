@@ -83,6 +83,8 @@ No hace falta que esté perfectamente alineado, sino más o menos. Ahora usamos 
 
 Ahora ya podemos **soldar los pines** a las **tiras de cobre**, para tener conectividad entre los conectores inferiores del PCB y los pines. Así es como queda la **placa final**:
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-18.jpg)
+
 (TODO)
 
 ## Fase 1
