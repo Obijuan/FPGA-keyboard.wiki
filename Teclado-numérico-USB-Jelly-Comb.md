@@ -63,6 +63,8 @@ Lo pegamos en el **contacto C8** del PCB, como se muestra en la foto
 
 Lo doblamos y lo pegamos por la **cara superior** de la electrónica, pasando por encima de la serigrafía que pone C8, hasta llegar a la **marca negra** del rotulador situada en el **extremo derecho**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-13.jpg)
+
 (TODO)
 
 ## Fase 1
