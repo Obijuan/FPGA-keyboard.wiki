@@ -17,6 +17,10 @@ El teclado tiene **4 tornillos** de estrella por la parte trasera
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-02.jpg)
 
+Los quitamos. **Tiramos** de la parte superior e inferior para separar ambas partes y **abrir el teclado** 
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-03.jpg)
+
 ## Fase 1
 
 En la primera fase se usan los mismos nombres de pines que se pueden leer en la **serigrafía** del **PCB** del interior
