@@ -45,6 +45,8 @@ Tenemos en total **12 contactos**, cuyos nombres están puesto en la cara superi
 
 Para conectarnos a esos contactos usaremos  una **tira de 12 pines macho**. La colocamos por la **cara superior** del PCB, de forma que el **agujero** de la parte superior derecha de la placa quede entre los **dos pines** situados más a la **derecha**. Con un **roturador** marcamos la posición del resto de pines
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-09.jpg)
+
 (TODO)
 
 ## Fase 1
