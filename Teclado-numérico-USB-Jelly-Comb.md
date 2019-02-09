@@ -69,6 +69,8 @@ Ahora cortamos el **cobre sobrante**. Así es como queda por ambas caras.
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-14.png)
 
+Lo repetimos con los demás contactos, salvo con el **C13** (Este contacto no se corresponde con ninguna fila ni columan de las teclas, por lo que no lo necesitaremos)
+
 (TODO)
 
 ## Fase 1
@@ -78,6 +80,8 @@ En la primera fase se usan los mismos nombres de pines que se pueden leer en la 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-01.png)
 
 Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **5 columnas** y un pin no usado (c13)
+
+
 
 
 |      |  C8 | C9  | C17 | C18 | C19 | 
