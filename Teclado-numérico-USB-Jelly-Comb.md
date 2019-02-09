@@ -35,6 +35,7 @@ Usando unos **alicates de corte**, quitamos los dos **componentes de la parte su
 
 También los podemos desoldar. Pero no importa que se destruyan. No los necesitamos
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-07.jpg)
 
 (TODO)
 
