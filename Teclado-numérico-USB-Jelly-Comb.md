@@ -25,6 +25,8 @@ Retiramos la **electrónica**. No tiene tornillos adicionales. Sólo hay que **t
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-04.jpg)
 
+El **cable USB** está conectado a la **electrónica** (PCB) por un conector blanco. Tiramos para sacarlo
+
 (TODO)
 
 ## Fase 1
