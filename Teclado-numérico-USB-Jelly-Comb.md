@@ -43,6 +43,8 @@ En la parte inferior (verde) se encuentran los **contactos** con el PCB flexible
 
 Tenemos en total **12 contactos**, cuyos nombres están puesto en la cara superior: **C13**, **C8**, **C9**, **C17-C19**, **R0-R5**
 
+Para conectarnos a esos contactos usaremos  una **tira de 12 pines macho**. La colocamos por la **cara superior** del PCB, de forma que el **agujero** de la parte superior derecha de la placa quede entre los **dos pines** situados más a la **derecha**. Con un **roturador** marcamos la posición del resto de pines
+
 (TODO)
 
 ## Fase 1
