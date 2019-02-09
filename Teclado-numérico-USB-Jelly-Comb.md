@@ -21,7 +21,9 @@ Los quitamos. **Tiramos** de la parte superior e inferior para separar ambas par
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-03.jpg)
 
-Retiramos la **electrónica**. No tiene tornillos adicionales. Sólo hay que tirar
+Retiramos la **electrónica**. No tiene tornillos adicionales. Sólo hay que **tirar** hacia fuera 
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-04.jpg)
 
 (TODO)
 
