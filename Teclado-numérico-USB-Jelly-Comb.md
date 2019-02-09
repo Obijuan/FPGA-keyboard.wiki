@@ -41,7 +41,7 @@ En la parte inferior (verde) se encuentran los **contactos** con el PCB flexible
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-08.png)
 
-Tenemos en total 12 conctados, cuyos nombres están puesto en la cara superior: **C13**, **C8**, **C9**, **C17-C19**, **R0-R5**
+Tenemos en total **12 contactos**, cuyos nombres están puesto en la cara superior: **C13**, **C8**, **C9**, **C17-C19**, **R0-R5**
 
 (TODO)
 
