@@ -87,6 +87,8 @@ Ahora ya podemos **soldar los pines** a las **tiras de cobre**, para tener conec
 
  La colocamos en su **lugar original**, haciendo presión para que entre bien
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-19.jpg)
+
 (TODO)
 
 ## Fase 1
