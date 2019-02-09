@@ -79,6 +79,8 @@ Colocamos la **tira de pines** sobre la **cara superior**, para comprobar que lo
 
 No hace falta que esté perfectamente alineado, sino más o menos. Ahora usamos un poco de **loctite** u otro pegamento para **fijar la tira de pines a la placa**. Lo hechamos en la parte **negra** de los pines, que está en contacto con el **borde superior de la placa**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-17.png)
+
 (TODO)
 
 ## Fase 1
@@ -87,9 +89,7 @@ En la primera fase se usan los mismos nombres de pines que se pueden leer en la 
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-01.png)
 
-Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **5 columnas** y un pin no usado (c13)
-
-
+Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **5 columnas** y un **pin no usado** (c13)
 
 
 |      |  C8 | C9  | C17 | C18 | C19 | 
