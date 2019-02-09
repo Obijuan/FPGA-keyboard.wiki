@@ -55,6 +55,8 @@ La **placa** queda como se muestra en esta foto
 
 Usando la **cinta de cobre adhesiva**, de 50mm de anchura, cortamos un **trozo de 1mm** aproximadamente
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-11.jpg)
+
 (TODO)
 
 ## Fase 1
