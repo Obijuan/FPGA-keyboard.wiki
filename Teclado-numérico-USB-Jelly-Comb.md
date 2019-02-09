@@ -49,6 +49,8 @@ Para conectarnos a esos contactos usaremos  una **tira de 12 pines macho**. La c
 
 La **placa** queda como se muestra en esta foto
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-10.jpg)
+
 (TODO)
 
 ## Fase 1
