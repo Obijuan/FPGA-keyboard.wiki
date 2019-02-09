@@ -69,7 +69,9 @@ Ahora cortamos el **cobre sobrante**. Así es como queda por ambas caras.
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-14.png)
 
-Lo repetimos con los demás contactos, salvo con el **C13** (Este contacto no se corresponde con ninguna fila ni columan de las teclas, por lo que no lo necesitaremos)
+Lo repetimos con los demás contactos, salvo con el **C13** (Este contacto no se corresponde con ninguna fila ni columan de las teclas, por lo que no lo necesitaremos). Así es como queda la **placa**, por las dos caras
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-15.png)
 
 (TODO)
 
