@@ -29,6 +29,8 @@ El **cable USB** está conectado a la **electrónica** (PCB) por un conector bla
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-05.jpg)
 
+Usando unos **alicates de corte**, quitamos los dos **componentes de la parte superior**: el conector blanco y el reloj. También los podemos desoldar. Pero no importa que se destruyan. No los necesitamos
+
 (TODO)
 
 ## Fase 1
