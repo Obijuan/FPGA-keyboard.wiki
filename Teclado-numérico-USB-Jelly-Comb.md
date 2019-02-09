@@ -59,6 +59,10 @@ Usando la **cinta de cobre adhesiva**, de 50mm de anchura, cortamos un **trozo d
 
 Lo pegamos en el **contacto C8** del PCB, como se muestra en la foto
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-12.jpg)
+
+
+
 (TODO)
 
 ## Fase 1
