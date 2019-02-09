@@ -89,6 +89,10 @@ Ahora ya podemos **soldar los pines** a las **tiras de cobre**, para tener conec
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-19.jpg)
 
+En la **parte trasera de la carcasa del teclado** hay que hacer un **hueco**, para que los **pines** puedan salir hacia el exterior
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-20.png)
+
 (TODO)
 
 ## Fase 1
