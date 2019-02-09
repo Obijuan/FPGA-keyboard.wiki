@@ -21,6 +21,10 @@ Los quitamos. **Tiramos** de la parte superior e inferior para separar ambas par
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-03.jpg)
 
+Retiramos la **electrónica**. No tiene tornillos adicionales. Sólo hay que tirar
+
+(TODO)
+
 ## Fase 1
 
 En la primera fase se usan los mismos nombres de pines que se pueden leer en la **serigrafía** del **PCB** del interior
