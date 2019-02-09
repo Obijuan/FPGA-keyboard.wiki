@@ -4,10 +4,10 @@ Notas sobre la ingeniería inversa del teclado numérico USB Jelly Comb
 
 (Todo) 
 
-## Caracterísicas
+## Material
 
-* Teclado numérico USB de 19 teclas
-* [Referencia en amazon](https://www.amazon.es/gp/product/B07CQGWNP2/ref=ppx_yo_dt_b_asin_title_o00__o00_s00?ie=UTF8&psc=1)
+* **Cinta de cobre adhesiva de 50mm** ([Referencia en Bricogeek](https://tienda.bricogeek.com/accesorios-robotica/840-cinta-de-cobre-adhesiva-50mm-15-metros.html))
+* Teclado numérico USB de 19 teclas modelo Jelly Comb ([Referencia en Amazon](https://www.amazon.es/gp/product/B07CQGWNP2/ref=ppx_yo_dt_b_asin_title_o00__o00_s00?ie=UTF8&psc=1))
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-01.jpg)
 
