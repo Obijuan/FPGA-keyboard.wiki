@@ -37,6 +37,12 @@ También los podemos desoldar. Pero no importa que se destruyan. No los necesita
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-07.jpg)
 
+En la parte inferior (verde) se encuentran los **contactos** con el PCB flexible. En total hay 14, sin embargo observando el PCB flexible vemos que los dos de la derecha no están conectados
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-08.png)
+
+Tenemos en total 12 conctados, cuyos nombres están puesto en la cara superior: **C13**, **C8**, **C9**, **C17-C19**, **R0-R5**
+
 (TODO)
 
 ## Fase 1
