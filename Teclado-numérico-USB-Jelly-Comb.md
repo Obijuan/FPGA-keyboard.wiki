@@ -93,6 +93,10 @@ En la **parte trasera de la carcasa del teclado** hay que hacer un **hueco**, pa
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-20.png)
 
+Esta es la misma **parte trasera** vista por la zona delantera, antes y después de hacer el hueco para los pines
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-21.png)
+
 (TODO)
 
 ## Fase 1
