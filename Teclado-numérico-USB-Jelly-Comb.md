@@ -101,7 +101,9 @@ Finalmente **cerramos el teclado**. Así es como queda
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-22.jpg)
 
-(TODO)
+Y esta es la vista delantera
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-23.jpg)
 
 ## Fase 1
 
