@@ -97,6 +97,10 @@ Esta es la misma **parte trasera** vista por la zona delantera, antes y después
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-21.png)
 
+Finalmente **cerramos el teclado**. Así es como queda
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-22.jpg)
+
 (TODO)
 
 ## Fase 1
