@@ -5,6 +5,7 @@
 * [Introducción](#introducci%C3%B3n)
 * [Material](#material)
 * [Modificado el teclado](#modificando-el-teclado)
+* [Distribución de pines (pinout)](#distrubuci%C3%B3n-de-pines-pinout)
 
 (Todo) 
 
