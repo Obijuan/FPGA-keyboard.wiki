@@ -1,8 +1,14 @@
-Notas sobre la ingeniería inversa del teclado numérico USB Jelly Comb
+(imagen)
 
 ## Contenido
 
 (Todo) 
+
+## Introducción
+
+(TODO)
+
+Notas sobre la ingeniería inversa del teclado numérico USB Jelly Comb
 
 ## Material
 
