@@ -20,7 +20,7 @@ Conexión de un teclado numérico comercial a la **FPGA**, para tener teclas chu
 * **Cinta de cobre adhesiva de 50mm** ([Referencia en Bricogeek](https://tienda.bricogeek.com/accesorios-robotica/840-cinta-de-cobre-adhesiva-50mm-15-metros.html))
 * **Tira de 12 pines macho**
 
-## Ingeniería inversa
+## Trucando el teclado
 
 El teclado tiene **4 tornillos** de estrella por la parte trasera
 
