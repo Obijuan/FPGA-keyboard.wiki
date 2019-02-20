@@ -4,6 +4,7 @@
 
 * [Introducción](#introducci%C3%B3n)
 * [Material](#material)
+* [Truncado el teclado](#trucando-el-teclado)
 
 (Todo) 
 
