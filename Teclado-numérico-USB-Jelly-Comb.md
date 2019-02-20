@@ -1,4 +1,4 @@
-(imagen)
+(imagen: Teclado conectado a la Alhambra 2, con los pull-ups internos)
 
 ## Contenido
 
@@ -7,6 +7,8 @@
 (Todo) 
 
 ## Introducción
+
+Conexión de un teclado numérico comercial a la **FPGA**, para tener teclas chulas :-). El modelo elegido es un **teclado USB**, modelo Jelly Comb. En esta documentación se muestra cómo **trucarlo** para eliminar la parte del USB y tener sólo el **teclado matricial**. Se muestran ejemplos del uso de teclas aisladas y de la lectura de la matriz completa. Las teclas de diferentes columnas se pueden usar como teclas aisladas (como cualquier otro pulsador)
 
 (TODO)
 
