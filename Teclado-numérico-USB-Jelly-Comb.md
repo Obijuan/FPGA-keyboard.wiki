@@ -24,6 +24,8 @@ Conexión de un teclado numérico comercial a la **FPGA**, para tener teclas chu
 
 ## Modificando el teclado
 
+En este apartado se describe el proceso de **trucado del teclado**, para eliminar el USB y convertirlo en un **teclado matricial** normal, al que luego le añadiremos los controladores para usarlo con la **FPGA**
+
 El teclado tiene **4 tornillos** de estrella por la parte trasera
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-02.jpg)
