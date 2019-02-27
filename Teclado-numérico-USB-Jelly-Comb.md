@@ -118,6 +118,10 @@ Y esta es la **vista delantera**
 
 ## Distribución de pines (pinout)
 
+Una vez trucado el teclado, se dispone de **11 pines**, de los cuales **5** son para identificar las **columnas** y **6** para las **filas**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-pinout-01.png)
+
 (TODO)
 
 ## Fase 1
