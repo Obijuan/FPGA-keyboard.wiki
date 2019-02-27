@@ -133,5 +133,11 @@ La **matriz de conexionado** es la siguiente:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-02.png)
 
+## Conexión a la placa Alhambra-II
+
+(TODO)
+
+* Conectando teclas aisladas
+* Conexión matricial
 
 
