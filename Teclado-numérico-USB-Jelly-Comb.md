@@ -19,7 +19,7 @@ Conexión de un teclado numérico comercial a la **FPGA**, para tener teclas chu
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-01.jpg)
 
 * **Cinta de cobre adhesiva de 50mm** ([Referencia en Bricogeek](https://tienda.bricogeek.com/accesorios-robotica/840-cinta-de-cobre-adhesiva-50mm-15-metros.html))
-* **Tira de 12 pines macho**
+* **Tira de 11 pines macho**
 
 ## Modificando el teclado
 
