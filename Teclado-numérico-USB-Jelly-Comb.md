@@ -6,8 +6,7 @@
 * [Material](#material)
 * [Modificado el teclado](#modificando-el-teclado)
 * [Distribución de pines (pinout)](#distribuci%C3%B3n-de-pines-pinout)
-
-(Todo) 
+* [Esquema eléctrico](#esquema-el%C3%A9ctrico)
 
 ## Introducción
 
