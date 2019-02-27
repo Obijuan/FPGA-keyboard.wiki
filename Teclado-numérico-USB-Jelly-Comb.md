@@ -7,6 +7,7 @@
 * [Modificado el teclado](#modificando-el-teclado)
 * [Distribución de pines (pinout)](#distribuci%C3%B3n-de-pines-pinout)
 * [Esquema eléctrico](#esquema-el%C3%A9ctrico)
+* [Conexión a la placa Alhambra II](#conexi%C3%B3n-a-la-placa-alhambra-ii)
 
 ## Introducción
 
