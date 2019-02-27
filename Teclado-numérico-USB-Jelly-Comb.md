@@ -138,6 +138,12 @@ La **matriz de conexionado** es la siguiente:
 
 (TODO)
 
+https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
+
+https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/examples/Teclado
+
+https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/blocks/Varios/Teclados
+
 * Conectando teclas aisladas
 * Conexión matricial
 
