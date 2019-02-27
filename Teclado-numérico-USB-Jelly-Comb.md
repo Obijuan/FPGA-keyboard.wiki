@@ -126,10 +126,11 @@ Mediante ingeniería inversa sobre el teclado se ha determinado la función de c
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-03.png)
 
+## Esquema eléctrico
 
-## TODO
+El **esquema** es el típico de un **teclado matricial**, en el que la teclas son pulsadores, que al ser apretados **unen** el cable de la **fila** con el su **columna**
 
-La **matriz de conexionado** es así:
+La **matriz de conexionado** es la siguiente:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-02.png)
 
