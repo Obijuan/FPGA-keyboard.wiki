@@ -118,37 +118,20 @@ Y esta es la **vista delantera**
 
 ## Distribución de pines (pinout)
 
-Una vez trucado el teclado, se dispone de **11 pines**, de los cuales **5** son para identificar las **columnas** y **6** para las **filas**
+Una vez trucado el teclado, se dispone de **11 pines**, de los cuales **5** son para identificar las **columnas** y **6** para las **filas**. Los pines **C** se refieren a columnas y los **R** a filas (rows)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-pinout-01.png)
 
-(TODO)
+Mediante ingeniería inversa sobre el teclado se ha determinado la función de cada pin. La **matriz del teclado** es la siguiente:
 
-## Fase 1
-
-En la primera fase se usan los mismos nombres de pines que se pueden leer en la **serigrafía** del **PCB** del interior
-
-![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-01.png)
-
-Los pines **C** se refieren a columnas y los **R** a filas (rows). En total hay **12 pines**, **6 filas** y **5 columnas** y un **pin no usado** (c13)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-03.png)
 
 
-|      |  C8 | C9  | C17 | C18 | C19 | 
-|------|-----|-----|-----|-----|-----|
-|**R0**|  7  |     |  +  |  9  |  8  |
-|**R1**|  4  | Back|     |  6  |  5  |
-|**R2**|  1  |     |Enter|  3  |  2  |
-|**R3**|     |     | 00  |  .  |  0  |
-|**R4**|NumLo|     |     |  *  |  /  |
-|**R5**|     |     |     |  -  |     |
-
+## TODO
 
 La **matriz de conexionado** es así:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-02.png)
 
-**Matriz simplificada**
-
-![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-03.png)
 
 
