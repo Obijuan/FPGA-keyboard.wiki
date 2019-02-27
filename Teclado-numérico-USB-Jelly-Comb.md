@@ -116,7 +116,7 @@ Y esta es la **vista delantera**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-23.jpg)
 
-## Distrubución de pines (pinout)
+## Distribución de pines (pinout)
 
 (TODO)
 
