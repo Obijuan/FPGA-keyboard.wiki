@@ -1,4 +1,4 @@
-(imagen: Teclado conectado a la Alhambra 2, con los pull-ups internos)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-24.jpg)
 
 ## Contenido
 
