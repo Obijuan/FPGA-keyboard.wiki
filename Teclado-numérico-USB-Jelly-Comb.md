@@ -146,7 +146,7 @@ Las **teclas** se pueden tratar como **pulsadores aislados**. Empezaremos conect
 
 #### Ejemplo: Conexión de la tecla backspace
 
-La tecla backspace es un pulsador que conecta los pines 
+La tecla backspace es un pulsador que conecta los **pines R1** y **C9**
 
 (TODO)
 
