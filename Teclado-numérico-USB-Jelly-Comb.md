@@ -148,6 +148,8 @@ Las **teclas** se pueden tratar como **pulsadores aislados**. Empezaremos conect
 
 La tecla backspace es un pulsador que conecta los **pines R1** y **C9**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-26.png)
+
 (TODO)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
