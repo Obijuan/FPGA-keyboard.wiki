@@ -136,7 +136,14 @@ La **matriz de conexionado** es la siguiente:
 
 ## Conexión a la placa Alhambra-II
 
-(Dibujo conexionado pines jelly-Alhambra)
+Empezaremos con la conexión de **teclas aisladas** y luego del **teclado completo**
+
+### Conexión de teclas aisladas
+
+
+(TODO)
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
 
 
 (TODO)
