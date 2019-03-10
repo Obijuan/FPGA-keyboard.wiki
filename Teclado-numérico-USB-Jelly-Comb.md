@@ -9,6 +9,7 @@
 * [Esquema eléctrico](#esquema-el%C3%A9ctrico)
 * [Conexión a la placa Alhambra II](#conexi%C3%B3n-a-la-placa-alhambra-ii)
   * [Conexión de teclas aisladas](#conexi%C3%B3n-de-teclas-aisladas)
+    * [Ejemplo: Conexión de la tecla backspace](#ejemplo-conexi%C3%B3n-de-la-tecla-backspace)
 
 ## Introducción
 
