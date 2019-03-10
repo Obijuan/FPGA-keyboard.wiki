@@ -141,6 +141,11 @@ Empezaremos con la conexión de **teclas aisladas** y luego del **teclado comple
 
 ### Conexión de teclas aisladas
 
+Las **teclas** se pueden tratar como **pulsadores aislados**. Empezaremos conectando sólo **una tecla**
+
+#### Ejemplo: Conexión de la tecla backspace
+
+La tecla backspace es un pulsador que conecta los pines 
 
 (TODO)
 
