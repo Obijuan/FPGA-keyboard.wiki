@@ -136,6 +136,9 @@ La **matriz de conexionado** es la siguiente:
 
 ## Conexión a la placa Alhambra-II
 
+(Dibujo conexionado pines jelly-Alhambra)
+
+
 (TODO)
 
 https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
