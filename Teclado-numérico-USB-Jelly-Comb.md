@@ -147,4 +147,4 @@ https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/blo
 * Conectando teclas aisladas
 * Conexión matricial
 
-
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-25.png)
