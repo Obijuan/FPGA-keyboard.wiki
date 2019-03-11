@@ -173,7 +173,9 @@ En este **vídeo** se muestra su funcionamiento. Ahora al **apretar** la tecla b
 
 (Vídeo)  
 
-(Metaestabilidad y antirrebotes)  
+#### Ejemplo 3: Metaestabilidad y antirrebotes
+
+
 (Detección de tecla pulsada (keypressed)  
 (Detección de tecla soltada (keyreleased)  
 (Controlador de tecla aislada)  
