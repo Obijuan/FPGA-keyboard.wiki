@@ -165,6 +165,8 @@ En este **vídeo** de youtube se puede ver la **prueba de funcionamiento**. Inic
 
 #### Ejemplo 2: Tecla backspace con lógica positiva
 
+Las **resistencias de pull-up** de la FPGA son muy cómodas porque nos permite conectar los pulsadores, o teclas, sin necesidad de añadir resistencias externas, sin embargo hace que nuestro pulsador sea de lógica negativa. Para convertilo a **lógica positiva** sólo hay que añadir una **puerta not**
+
 (Circuito con puerta Not)  
 (Vídeo)  
 
