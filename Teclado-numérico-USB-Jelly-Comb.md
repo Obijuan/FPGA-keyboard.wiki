@@ -167,7 +167,8 @@ En este **vídeo** de youtube se puede ver la **prueba de funcionamiento**. Inic
 
 Las **resistencias de pull-up** de la FPGA son muy cómodas porque nos permite conectar los pulsadores, o teclas, sin necesidad de añadir resistencias externas, sin embargo hace que nuestro pulsador sea de lógica negativa. Para convertilo a **lógica positiva** sólo hay que añadir una **puerta not**
 
-(Circuito con puerta Not)  
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-03.png)
+
 (Vídeo)  
 
 (Metaestabilidad y antirrebotes)  
