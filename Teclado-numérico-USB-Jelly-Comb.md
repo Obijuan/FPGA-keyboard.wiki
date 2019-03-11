@@ -169,6 +169,8 @@ Las **resistencias de pull-up** de la FPGA son muy cómodas porque nos permite c
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-03.png)
 
+En este **vídeo** se muestra su funcionamiento. Ahora al **apretar** la tecla backspace se **enciende el LED**, y cuando está en **reposo** el LED está **apagado**
+
 (Vídeo)  
 
 (Metaestabilidad y antirrebotes)  
