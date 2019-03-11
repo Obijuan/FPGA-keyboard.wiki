@@ -10,6 +10,7 @@
 * [Conexión a la placa Alhambra II](#conexi%C3%B3n-a-la-placa-alhambra-ii)
   * [Conexión de teclas aisladas](#conexi%C3%B3n-de-teclas-aisladas)
     * [Ejemplo 1: Conexión de la tecla backspace](#ejemplo-1-conexi%C3%B3n-de-la-tecla-backspace)
+    * [Ejemplo 2: Tecla backspace con lógica positiva](#ejemplo-2-tecla-backspace-con-l%C3%B3gica-positiva)
 
 ## Introducción
 
