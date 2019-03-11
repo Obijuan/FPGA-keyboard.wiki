@@ -150,6 +150,10 @@ La tecla backspace es un pulsador que conecta los **pines R1** y **C9**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-26.png)
 
+Este es el **escenario** para las pruebas. Además del **teclado** y la **Alhambra-II**, se ha conectado un **LED externo** en el pin **D2**
+
+(Escenario pruebas)
+
 (TODO)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
