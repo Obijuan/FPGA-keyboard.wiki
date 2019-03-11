@@ -144,7 +144,7 @@ Empezaremos con la conexión de **teclas aisladas** y luego del **teclado comple
 
 Las **teclas** se pueden tratar como **pulsadores aislados**. Empezaremos conectando sólo **una tecla**
 
-#### Ejemplo: Conexión de la tecla backspace
+#### Ejemplo 1: Conexión de la tecla backspace
 
 La tecla backspace es un pulsador que conecta los **pines R1** y **C9**
 
@@ -161,6 +161,8 @@ El circuito de **prueba** es este: [Tecla-backspace-01.ice](https://github.com/O
 En este **vídeo** de youtube se puede ver la **prueba de funcionamiento**. Inicialmente el LED está encendido. En reposo, cuando no está la tecla pulsada, por la entrada D12 entra un **1**, debido a la resistencia de **pull-up**. Al **apretar** la tecla backspace entra un **0** y se apaga el LED
 
 [![Click to see the youtube video](http://img.youtube.com/vi/IFpviAhUTqQ/0.jpg)](https://www.youtube.com/watch?v=IFpviAhUTqQ)
+
+#### Ejemplo 2: Tecla backspace con lógica positiva
 
 (TODO)
 
