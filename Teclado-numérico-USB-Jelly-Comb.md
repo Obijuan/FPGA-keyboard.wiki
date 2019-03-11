@@ -165,6 +165,14 @@ En este **vídeo** de youtube se puede ver la **prueba de funcionamiento**. Inic
 
 #### Ejemplo 2: Tecla backspace con lógica positiva
 
+(Circuito con puerta Not)  
+(Vídeo)  
+
+(Metaestabilidad y antirrebotes)  
+(Detección de tecla pulsada (keypressed)  
+(Detección de tecla soltada (keyreleased)  
+(Controlador de tecla aislada)  
+
 (TODO)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
