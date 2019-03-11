@@ -154,6 +154,11 @@ Este es el **escenario** para las pruebas. Además del **teclado** y la **Alhamb
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-01.png)
 
+El circuito de **prueba** es este: [Tecla-backspace-01.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-01.ice). La conexión de la tecla la hacemos directamente, por lo que activamos la resistencia del **pull-up** de la **entrada D12**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-02.png)
+
+En este **vídeo** de youtube se puede ver la **prueba de funcionamiento**. Inicialmente el LED está encendido. En reposo, cuando no está la tecla pulsada, por la entrada D12 entra un **1**, debido a la resistencia del pull-up. Al **apretar** la tecla backspace entra un **0** y se apaga el LED
 
 (TODO)
 
