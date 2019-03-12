@@ -172,7 +172,11 @@ Las **resistencias de pull-up** de la FPGA son muy cómodas porque nos permite c
 
 En este **vídeo** se muestra su funcionamiento. Ahora al **apretar** la tecla backspace se **enciende el LED**, y cuando está en **reposo** el LED está **apagado**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/QdSz8eh_024/0.jpg)](https://www.youtube.com/watch?v=QdSz8eh_024)
+
 (Vídeo)  
+
+
 
 #### Ejemplo 3: Metaestabilidad y antirrebotes
 
