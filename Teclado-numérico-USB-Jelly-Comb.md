@@ -13,6 +13,7 @@
     * [Ejemplo 2: Tecla backspace con lógica positiva](#ejemplo-2-tecla-backspace-con-l%C3%B3gica-positiva)
     * [Ejemplo 3: metaestabilidad y antirrebotes](#ejemplo-3-metaestabilidad-y-antirrebotes)
     * [Ejemplo 4: Detectando la pulsación](#ejemplo-4-detectando-la-pulsaci%C3%B3n)
+    * [Ejemplo 5: Detectando la pulsación y la liberación](#ejemplo-5-detectando-la-pulsaci%C3%B3n-y-la-liberaci%C3%B3n)
 
 ## Introducción
 
