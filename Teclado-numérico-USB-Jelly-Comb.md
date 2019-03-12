@@ -200,6 +200,7 @@ Y en este **vídeo** lo vemos en acción. Con cada pulsación escuchamos el **pi
 
 [![Click to see the youtube video](http://img.youtube.com/vi/TCL0tt1gZ4Q/0.jpg)](https://www.youtube.com/watch?v=TCL0tt1gZ4Q)
 
+#### Ejemplo 5: Detectando la pulsación y la liberación
 
 (Detección de tecla soltada (keyreleased)  
 (Controlador de tecla aislada)  
