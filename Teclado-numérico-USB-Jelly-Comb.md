@@ -195,8 +195,6 @@ Este es el nuevo **circuito**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-05.png)
 
-(escenario)
-
 
 
 (Detección de tecla pulsada (keypressed)  
