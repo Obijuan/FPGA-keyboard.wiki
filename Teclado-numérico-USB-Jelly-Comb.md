@@ -174,12 +174,11 @@ En este **vídeo** se muestra su funcionamiento. Ahora al **apretar** la tecla b
 
 [![Click to see the youtube video](http://img.youtube.com/vi/QdSz8eh_024/0.jpg)](https://www.youtube.com/watch?v=QdSz8eh_024)
 
-(Vídeo)  
-
-
-
 #### Ejemplo 3: Metaestabilidad y antirrebotes
 
+El circuito anterior funciona, pero en realidad no es correcto del todo. Para que cumpla las [reglas del diseño síncrono](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-22:-Reglas-de-dise%C3%B1o-s%C3%ADncrono), y evitar los **problemas de metaestabilidad**, es preciso que la señal de entrada atraviese **dos biestables D**
+
+Además, tenemos que añadir un componente antirrebotes para estabilizar la lectura de la tecla
 
 (Detección de tecla pulsada (keypressed)  
 (Detección de tecla soltada (keyreleased)  
