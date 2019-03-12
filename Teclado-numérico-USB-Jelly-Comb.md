@@ -182,6 +182,14 @@ Además, tenemos que añadir un componente **antirrebotes** para **estabilizar**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-04.png)
 
+#### Ejemplo 4: Detectando la pulsación
+
+Para saber cuándo se ha pulsado la tecla usamos un **detector de flancos de subida**. Es un coponente que **genera un tic** cada vez que se recibe un **flanco de subida**, o lo que es lo mismo, cada vez que la tecla **cambia de 0 a 1** (de no pulsada a pulsada). Para comprobar su funcionamiento haremos que se emita un **pitido corto** con cada pulsación
+
+(escenario)
+
+
+
 (Detección de tecla pulsada (keypressed)  
 (Detección de tecla soltada (keyreleased)  
 (Controlador de tecla aislada)  
