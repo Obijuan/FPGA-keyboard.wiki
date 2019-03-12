@@ -195,9 +195,12 @@ Este es el nuevo **circuito**
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-05.png)
 
+Y en este **vídeo** lo vemos en acción. Con cada pulsación escuchamos el **pitido**
 
 
-(Detección de tecla pulsada (keypressed)  
+[![Click to see the youtube video](http://img.youtube.com/vi/TCL0tt1gZ4Q/0.jpg)](https://www.youtube.com/watch?v=TCL0tt1gZ4Q)
+
+
 (Detección de tecla soltada (keyreleased)  
 (Controlador de tecla aislada)  
 
