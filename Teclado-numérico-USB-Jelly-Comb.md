@@ -178,7 +178,9 @@ En este **vídeo** se muestra su funcionamiento. Ahora al **apretar** la tecla b
 
 El circuito anterior funciona, pero en realidad no es correcto del todo. Para que cumpla las [reglas del diseño síncrono](https://github.com/Obijuan/open-fpga-verilog-tutorial/wiki/Cap%C3%ADtulo-22:-Reglas-de-dise%C3%B1o-s%C3%ADncrono), y evitar los **problemas de metaestabilidad**, es preciso que la señal de entrada atraviese **dos biestables D**
 
-Además, tenemos que añadir un componente antirrebotes para estabilizar la lectura de la tecla
+Además, tenemos que añadir un componente **antirrebotes** para **estabilizar** la lectura de la tecla
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-04.png)
 
 (Detección de tecla pulsada (keypressed)  
 (Detección de tecla soltada (keyreleased)  
