@@ -186,6 +186,14 @@ Además, tenemos que añadir un componente **antirrebotes** para **estabilizar**
 
 Para saber cuándo se ha pulsado la tecla usamos un **detector de flancos de subida**. Es un coponente que **genera un tic** cada vez que se recibe un **flanco de subida**, o lo que es lo mismo, cada vez que la tecla **cambia de 0 a 1** (de no pulsada a pulsada). Para comprobar su funcionamiento haremos que se emita un **pitido corto** con cada pulsación
 
+Añadimos un **zumbador** al escenario
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-06.png)
+
+Este es el nuevo **circuito**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-05.png)
+
 (escenario)
 
 
