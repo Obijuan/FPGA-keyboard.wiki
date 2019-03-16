@@ -218,6 +218,16 @@ Este mismo circuito se puede hacer empleando el **bloque Detector-2**, que incor
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-08.png)
 
+### El bloque Key
+
+El circuito para **leer una tecla aislada** lo encapsulamos dentro del **bloque key**. Tiene **una entrada**, que se conecta al **pin** de entrada donde está la tecla y **tres salidas**:
+* **k**: Salida por nivel. Indica el estado de la tecla: 0 No pulsada y 1 Pulsada
+* **kdown**: Se emite un tic cada vez que la tecla se ha pulsado
+* **kup**: se emite un tica cad vez que la tecla se ha liberado
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-01.png)
+
+
 #### Ejemplo 6: El bloque Key
 
 (TODO)
