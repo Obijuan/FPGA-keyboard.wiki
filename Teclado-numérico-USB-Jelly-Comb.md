@@ -213,7 +213,9 @@ En este **vídeo** lo vemos en funcionamiento. Podemos escuchar claramente los *
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YQmEWZz1FUs/0.jpg)](https://www.youtube.com/watch?v=YQmEWZz1FUs)
 
-(Mismo pero con el bloque de subida y bajada)
+Este mismo circuito se puede hacer empleando el **bloque Detector-2**, que incorpora **ambos detectores** de flancos: de subida y bajada. Está incluido en la **colección Jedi**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-08.png)
 
 #### Ejemplo 6: El bloque Key
 
