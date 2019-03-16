@@ -211,6 +211,10 @@ Como ambos pitidos se generan en **instantes diferentes**, los podemos combinar 
 
 En este **vídeo** lo vemos en funcionamiento. Podemos escuchar claramente los **dos tonos** correspondientes a la **pulsación** y la **liberación** de la **tecla backspace**
 
+[![Click to see the youtube video](http://img.youtube.com/vi/YQmEWZz1FUs/0.jpg)](https://www.youtube.com/watch?v=YQmEWZz1FUs)
+
+
+
 (TODO)
 (Controlador de tecla aislada)  
 
