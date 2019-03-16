@@ -207,7 +207,7 @@ Detectar cuándo la tecla se ha **liberado** es similar a la detección de la pu
 
 Como ambos pitidos se generan en **instantes diferentes**, los podemos combinar con una **puerta OR** para escucharlos por el mismo **zumbador**. Este es el circuito:
 
-
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-07.png)
 
 (TODO)
 (Controlador de tecla aislada)  
