@@ -203,7 +203,13 @@ Y en este **vídeo** lo vemos en acción. Con cada pulsación escuchamos el **pi
 
 #### Ejemplo 5: Detectando la pulsación y la liberación
 
-(Detección de tecla soltada (keyreleased)  
+Detectar cuándo la tecla se ha **liberado** es similar a la detección de la pulsación, pero usando un detector de **flanco de bajada** en vez de subida. Para detectar ambos eventos colocamos los dos detectores de flancos en paralelo. Para comprobar su funcionamiento haremos que se emita un sonido más agudo al liberar la tecla
+
+Como ambos pitidos se generan en **instantes diferentes**, los podemos combinar con una **puerta OR** para escucharlos por el mismo **zumbador**. Este es el circuito:
+
+
+
+(TODO)
 (Controlador de tecla aislada)  
 
 (TODO)
