@@ -15,7 +15,7 @@
     * [Ejemplo 4: Detectando la pulsación](#ejemplo-4-detectando-la-pulsaci%C3%B3n)
     * [Ejemplo 5: Detectando la pulsación y la liberación](#ejemplo-5-detectando-la-pulsaci%C3%B3n-y-la-liberaci%C3%B3n)
   * [El bloque key](#el-bloque-key)
-    * [Ejemplo 6: Probando el bloque key](h#ejemplo-6-probando-el-bloque-key)
+    * [Ejemplo 6: Probando el bloque key](#ejemplo-6-probando-el-bloque-key)
 
 ## Introducción
 
