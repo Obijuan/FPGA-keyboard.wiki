@@ -228,11 +228,12 @@ El circuito para **leer una tecla aislada** lo encapsulamos dentro del **bloque 
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-01.png)
 
-
 #### Ejemplo 6: Probando el bloque Key
 
-(TODO)
-(Controlador de tecla aislada)  
+Para **probar** el bloque key **rehacemos** el circuito del ejemplo 5, que emite un pitido al apretar la tecla backspace y otro más agudo al soltarla
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-02.png)
+
 
 (TODO)
 
