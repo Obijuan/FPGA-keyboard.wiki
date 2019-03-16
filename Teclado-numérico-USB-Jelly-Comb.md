@@ -213,7 +213,9 @@ En este **vídeo** lo vemos en funcionamiento. Podemos escuchar claramente los *
 
 [![Click to see the youtube video](http://img.youtube.com/vi/YQmEWZz1FUs/0.jpg)](https://www.youtube.com/watch?v=YQmEWZz1FUs)
 
+(Mismo pero con el bloque de subida y bajada)
 
+#### Ejemplo 6: El bloque Key
 
 (TODO)
 (Controlador de tecla aislada)  
