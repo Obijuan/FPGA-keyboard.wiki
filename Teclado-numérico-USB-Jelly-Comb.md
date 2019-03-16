@@ -234,6 +234,9 @@ Para **probar** el bloque key **rehacemos** el circuito del ejemplo 5, que emite
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-02.png)
 
+(Bloque key-beep)  
+(Ejemplo del bloque key-beep)  
+
 
 (TODO)
 
