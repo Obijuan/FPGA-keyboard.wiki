@@ -17,6 +17,7 @@
   * [El bloque key](#el-bloque-key)
     * [Ejemplo 6: Probando el bloque key](#ejemplo-6-probando-el-bloque-key)
     * [Bloque key-beep, con sonido](#bloque-key-beep-con-sonido)
+    * [Ejemplo 7: Probando el bloque Key-beep](#ejemplo-7-probando-el-bloque-key-beep)
 
 ## Introducción
 
