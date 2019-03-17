@@ -253,6 +253,13 @@ Este es el **circuito** para probar el **bloque Key-beep**. Funciona igual que e
 
 
 (TODO)
+(Añadir un LED externo más)  
+(Esquema conexionado)  
+(Ejemplo 8: Teclas backspace y -)  
+(Escenario)  
+(vídeo)  
+(Ejemplo 9: Led up, led down) Ejemplo del LED que sube y baja con las teclas  
+
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
 
