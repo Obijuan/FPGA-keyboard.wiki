@@ -255,11 +255,11 @@ Añadiremos una tecla más, la **tecla menos** (-), para tener **dos teclas aisl
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-01.png)
 
-(TODO)
-(Añadir un LED externo más)  
-(Esquema conexionado)  
-(Ejemplo 8: Teclas backspace y -)  
+(TODO)  
+
 (Escenario)  
+(Ejemplo 8: Teclas backspace y -)  
+
 (vídeo)  
 (Ejemplo 9: Led up, led down) Ejemplo del LED que sube y baja con las teclas  
 
