@@ -237,6 +237,7 @@ Para **probar** el bloque key **rehacemos** el circuito del ejemplo 5, que emite
 
 #### Bloque Key-beep, con sonido
 
+Emitir un **pitido corto** en la **pulsación de la tecla** es algo muy común en los teclados porque da un **feedback al usuario**. Es algo que se usa mucho, por lo que es conveniente **ampliar** el bloque Key para conectarlo directamente a un **zumbador**. Es la misión del bloque **Key-beep**:
 
 
 (Bloque key-beep)  
