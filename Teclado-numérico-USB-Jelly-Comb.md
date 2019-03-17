@@ -239,8 +239,8 @@ Para **probar** el bloque key **rehacemos** el circuito del ejemplo 5, que emite
 
 Emitir un **pitido corto** en la **pulsación de la tecla** es algo muy común en los teclados porque da un **feedback al usuario**. Es algo que se usa mucho, por lo que es conveniente **ampliar** el bloque Key para conectarlo directamente a un **zumbador**. Es la misión del bloque **Key-beep**:
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-03.png)
 
-(Bloque key-beep)  
 (Ejemplo del bloque key-beep)  
 
 
