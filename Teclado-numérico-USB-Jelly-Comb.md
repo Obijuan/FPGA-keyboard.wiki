@@ -241,6 +241,8 @@ Emitir un **pitido corto** en la **pulsación de la tecla** es algo muy común e
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-03.png)
 
+#### Ejemplo 7: Probando el bloque Key-beep
+
 (Ejemplo del bloque key-beep)  
 
 
