@@ -251,6 +251,9 @@ Este es el **circuito** para probar el **bloque Key-beep**. Funciona igual que e
 
 ### Leyendo varias teclas aisladas
 
+Añadiremos una tecla más, la **tecla menos** (-), para tener **dos teclas aisladas** conectadas. Cuando se aprieta esta tecla se unen los pines **R5** y **C18** del teclado. Conectaremos la nueva tecla a la **entrada D11** de la placa Alhambra. Este es el **conexionado**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-01.png)
 
 (TODO)
 (Añadir un LED externo más)  
