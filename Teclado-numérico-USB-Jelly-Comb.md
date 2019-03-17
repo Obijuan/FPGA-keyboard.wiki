@@ -248,6 +248,7 @@ Este es el **circuito** para probar el **bloque Key-beep**. Funciona igual que e
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-04.png)
 
+### Leyendo varias teclas aisladas
 
 
 (TODO)
