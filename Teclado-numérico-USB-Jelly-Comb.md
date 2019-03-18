@@ -204,6 +204,8 @@ Añadimos un **zumbador** al escenario
 
 Este es el nuevo **circuito**
 
+[Tecla-backspace-04.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-04.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-05.png)
 
 Y en este **vídeo** lo vemos en acción. Con cada pulsación escuchamos el **pitido**
