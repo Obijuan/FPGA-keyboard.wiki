@@ -266,11 +266,12 @@ Este es el **circuito** para detectar la pulsación de cualquier de las dos tecl
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-03.png)
 
+En este **vídeo** de muestra el **funcionamiento**
+
+[![Click to see the youtube video](http://img.youtube.com/vi/g1H-S0RkwfY/0.jpg)](https://www.youtube.com/watch?v=g1H-S0RkwfY)
+
 (TODO)  
 
-(Ejemplo 8: Teclas backspace y -)  
-
-(vídeo)  
 (Ejemplo 9: Led up, led down) Ejemplo del LED que sube y baja con las teclas  
 
 
