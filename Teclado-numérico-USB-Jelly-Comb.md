@@ -219,6 +219,8 @@ Detectar cuándo la tecla se ha **liberado** es similar a la detección de la pu
 
 Como ambos pitidos se generan en **instantes diferentes**, los podemos combinar con una **puerta OR** para escucharlos por el mismo **zumbador**. Este es el circuito:
 
+[Tecla-backspace-05.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-05.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-07.png)
 
 En este **vídeo** lo vemos en funcionamiento. Podemos escuchar claramente los **dos tonos** correspondientes a la **pulsación** y la **liberación** de la **tecla backspace**
