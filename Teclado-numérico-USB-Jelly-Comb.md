@@ -276,6 +276,8 @@ En el **escenario** añadimos un **LED** adicional, para mostrar el estado de la
 
 Este es el **circuito** para detectar la pulsación de cualquier de las dos teclas: **backspace** o **menos**. Se emite un **pitido corto** al apretar cualquier de ellas. En el LED rojo se muestra el estado de la tecla menos y en el verde el de backspace. Se usan dos **bloques key**:
 
+[Tecla-backspace-08.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-08.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-03.png)
 
 En este **vídeo** de muestra el **funcionamiento**
