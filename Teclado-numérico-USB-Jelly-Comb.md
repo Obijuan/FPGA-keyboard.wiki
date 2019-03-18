@@ -190,6 +190,8 @@ El circuito anterior funciona, pero en realidad no es correcto del todo. Para qu
 
 Además, tenemos que añadir un componente **antirrebotes** para **estabilizar** la lectura de la tecla
 
+[Tecla-backspace-03.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-03.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-backspace-04.png)
 
 #### Ejemplo 4: Detectando la pulsación
