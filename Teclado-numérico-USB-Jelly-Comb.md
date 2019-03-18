@@ -255,9 +255,13 @@ Añadiremos una tecla más, la **tecla menos** (-), para tener **dos teclas aisl
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-01.png)
 
+En el **escenario** añadimos un **LED** adicional, para mostrar el estado de la **tecla menos**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-02.png)
+
+
 (TODO)  
 
-(Escenario)  
 (Ejemplo 8: Teclas backspace y -)  
 
 (vídeo)  
