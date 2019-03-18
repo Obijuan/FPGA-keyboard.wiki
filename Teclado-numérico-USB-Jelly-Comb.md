@@ -258,6 +258,8 @@ Emitir un **pitido corto** en la **pulsación de la tecla** es algo muy común e
 
 Este es el **circuito** para probar el **bloque Key-beep**. Funciona igual que el **ejemplo 4**: Al apretar la tecla backspace se genera un pitido corto (pero NO al soltarla). Todo queda mucho más compacto, y ahora lo podemos **integrar fácilmente** en nuestros proyectos. Es el poder del **diseño jerárquico**
 
+[Tecla-backspace-07.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-07.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-04.png)
 
 ### Leyendo varias teclas aisladas
