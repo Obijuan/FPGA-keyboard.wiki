@@ -288,12 +288,11 @@ En este **vídeo** de muestra el **funcionamiento**
 
 Usaremos las teclas backspace y menos para **subir** y **bajar** respectivamente un LED. Al apretar backspace el LED ascenderá una posición y al apretar menos bajará. El **circuito** es el siguiente:
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-04.png)
 
+En este **vídeo** se muestra en **acción**:
 
 (TODO)
-
-(Ejemplo 9: Led up, led down) Ejemplo del LED que sube y baja con las teclas  
-
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
 
