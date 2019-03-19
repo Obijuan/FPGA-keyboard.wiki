@@ -295,6 +295,8 @@ Se usa un **contador ascendente/descendete**. Cuando se aprieta backspace, el co
 
 En este **vídeo** se muestra en **acción**:
 
+[![Click to see the youtube video](http://img.youtube.com/vi/jdfbXbYXVzE/0.jpg)](https://www.youtube.com/watch?v=jdfbXbYXVzE)
+
 (TODO)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
