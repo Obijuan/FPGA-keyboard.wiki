@@ -284,7 +284,13 @@ En este **vídeo** de muestra el **funcionamiento**
 
 [![Click to see the youtube video](http://img.youtube.com/vi/g1H-S0RkwfY/0.jpg)](https://www.youtube.com/watch?v=g1H-S0RkwfY)
 
-(TODO)  
+#### Ejemplo 9: Movimiento del LED arriba y abajo
+
+Usaremos las teclas backspace y menos para **subir** y **bajar** respectivamente un LED. Al apretar backspace el LED ascenderá una posición y al apretar menos bajará. El **circuito** es el siguiente:
+
+
+
+(TODO)
 
 (Ejemplo 9: Led up, led down) Ejemplo del LED que sube y baja con las teclas  
 
