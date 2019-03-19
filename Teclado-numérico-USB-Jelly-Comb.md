@@ -291,6 +291,8 @@ Usaremos las teclas backspace y menos para **subir** y **bajar** respectivamente
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-04.png)
 
+Se usa un **contador ascendente/descendete**. Cuando se aprieta backspace, el contador se **incrementa** en una unidad, haciendo que el LED suba, a través del decodificador de 3 a 8. Al apretar la tecla menos se **decrementa** el contador
+
 En este **vídeo** se muestra en **acción**:
 
 (TODO)
