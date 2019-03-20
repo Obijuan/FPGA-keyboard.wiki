@@ -18,7 +18,7 @@
     * [Ejemplo 6: Probando el bloque key](#ejemplo-6-probando-el-bloque-key)
     * [Bloque key-beep, con sonido](#bloque-key-beep-con-sonido)
     * [Ejemplo 7: Probando el bloque Key-beep](#ejemplo-7-probando-el-bloque-key-beep)
-  * [Leyendo varias teclas aisladas](#leyendo-varias-teclas-aisladas)
+  * [Leyendo varias teclas aisladas](#leyendo-dos-teclas-aisladas)
     * [Ejemplo 8: Lectura de backspace y la tecla menos](#ejemplo-8-lectura-de-backspace-y-la-tecla-menos)
     * [Ejemplo 9: Movimiento del LED arriba y abajo](#ejemplo-9-movimiento-del-led-arriba-y-abajo)
 
