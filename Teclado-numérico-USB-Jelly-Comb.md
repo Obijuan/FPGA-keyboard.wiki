@@ -297,6 +297,13 @@ En este **vídeo** se muestra en **acción**:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/jdfbXbYXVzE/0.jpg)](https://www.youtube.com/watch?v=jdfbXbYXVzE)
 
+### Leyendo tres teclas aisladas
+
+Para finalizar con la **lectura de teclas aislados**, añadiremos una más: **ENTER**. De esta forma podremos usar **dos teclas** para **seleccionar** y **una**, ENTER, para **aceptar** la selección
+
+(Dibujo del conexionado de la tecla Enter)
+
+
 (TODO)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
