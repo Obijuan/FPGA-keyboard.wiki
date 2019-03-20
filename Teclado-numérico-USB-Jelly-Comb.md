@@ -263,7 +263,7 @@ Este es el **circuito** para probar el **bloque Key-beep**. Funciona igual que e
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-block-04.png)
 
-### Leyendo varias teclas aisladas
+### Leyendo dos teclas aisladas
 
 Añadiremos una tecla más, la **tecla menos** (-), para tener **dos teclas aisladas** conectadas. Cuando se aprieta esta tecla se unen los pines **R5** y **C18** del teclado. Conectaremos la nueva tecla a la **entrada D11** de la placa Alhambra. Este es el **conexionado**
 
