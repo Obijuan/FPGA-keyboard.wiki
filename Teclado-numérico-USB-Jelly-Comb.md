@@ -22,6 +22,7 @@
     * [Ejemplo 8: Lectura de backspace y la tecla menos](#ejemplo-8-lectura-de-backspace-y-la-tecla-menos)
     * [Ejemplo 9: Movimiento del LED arriba y abajo](#ejemplo-9-movimiento-del-led-arriba-y-abajo)
   * [Leyendo tres teclas aisladas](#leyendo-tres-teclas-aisladas)
+    * [Ejemplo 10: Selector de 8 elementos](#ejemplo-10-selector-de-8-elementos)
 
 ## Introducción
 
