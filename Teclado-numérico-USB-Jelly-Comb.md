@@ -306,7 +306,11 @@ Para finalizar con la **lectura de teclas aislados**, añadiremos una más: **EN
 
 ![](https://raw.githubusercontent.com/Obijuan/FPGA-keyboard/master/wiki/jelly-keyboard/tecla-back-menos-enter-01.png)
 
+En el **escenario** añadimos un **LED externo** adicional, que se encenderá cuando se apriete el **ENTER**, y un **display de 7 segmentos**, conectado a las salidas **DD5-DD0** y **D0** de la Alhambra-II
 
+(Dibujo escenario)
+
+#### Ejemplo 10: 
 
 (TODO)
 
