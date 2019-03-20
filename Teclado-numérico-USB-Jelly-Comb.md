@@ -299,9 +299,10 @@ En este **vídeo** se muestra en **acción**:
 
 ### Leyendo tres teclas aisladas
 
-Para finalizar con la **lectura de teclas aislados**, añadiremos una más: **ENTER**. De esta forma podremos usar **dos teclas** para **seleccionar** y **una**, ENTER, para **aceptar** la selección
+Para finalizar con la **lectura de teclas aislados**, añadiremos una más: **ENTER**. De esta forma podremos usar **dos teclas** para **seleccionar** y **una**, ENTER, para **aceptar** la selección. Cuando se aprieta la **tecla ENTER**, se unen los pines **R2** y **C17**. El nuevo **conexionado** es el siguiente:
 
-(Dibujo del conexionado de la tecla Enter)
+![](https://raw.githubusercontent.com/Obijuan/FPGA-keyboard/master/wiki/jelly-keyboard/tecla-back-menos-enter-01.png)
+
 
 
 (TODO)
