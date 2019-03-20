@@ -310,7 +310,15 @@ En el **escenario** añadimos un **LED externo** adicional, que se encenderá cu
 
 (Dibujo escenario)
 
-#### Ejemplo 10: 
+#### Ejemplo 10: Selector de 8 elementos
+
+Como ejemplo haremos un **selector de 8 elementos**. Con las teclas **backspace** y **menos** seleccionamos entre los 8 LEDs. Al apretar la **tecla ENTER** se muestra el **número** del elemento seleccionado (0-7) en el **display de 7 segmentos**
+
+(Screenshot circuito)
+
+(Vídeo)
+
+
 
 (TODO)
 
