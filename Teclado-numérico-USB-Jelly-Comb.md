@@ -309,11 +309,13 @@ Para finalizar con la **lectura de teclas aislados**, añadiremos una más: **EN
 
 En el **escenario** añadimos un **LED externo** adicional, que se encenderá cuando se apriete el **ENTER**, y un **display de 7 segmentos**, conectado a las salidas **DD5-DD0** y **D0** de la Alhambra-II
 
-(Dibujo escenario)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-enter-02.png)
 
 #### Ejemplo 10: Selector de 8 elementos
 
 Como ejemplo haremos un **selector de 8 elementos**. Con las teclas **backspace** y **menos** seleccionamos entre los 8 LEDs. Al apretar la **tecla ENTER** se muestra el **número** del elemento seleccionado (0-7) en el **display de 7 segmentos**
+
+
 
 (Screenshot circuito)
 
