@@ -315,12 +315,13 @@ En el **escenario** añadimos un **LED externo** adicional, que se encenderá cu
 
 Como ejemplo haremos un **selector de 8 elementos**. Con las teclas **backspace** y **menos** seleccionamos entre los 8 LEDs. Al apretar la **tecla ENTER** se muestra el **número** del elemento seleccionado (0-7) en el **display de 7 segmentos**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/tecla-back-menos-enter-03.png)
+
+Al apretar ENTER se captura el valor del contador en el registro de 3 bits, que está conectado al decodificador de 7 segmentos. El tic generado se lleva al componente beep para hacer que suene con un tono más agudo que las otras dos teclas
+
+En este vídeo se muestra su funcionamiento. ¡Es adictivo! :-)
+
 [![Click to see the youtube video](http://img.youtube.com/vi/J-w1B5X_KIw/0.jpg)](https://www.youtube.com/watch?v=J-w1B5X_KIw)
-
-(Screenshot circuito)
-
-(Vídeo)
-
 
 (TODO)
 
