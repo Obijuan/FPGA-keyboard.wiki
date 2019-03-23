@@ -339,7 +339,7 @@ En esta imagen se muestran los **códigos** (keycodes) de las teclas. Los códig
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-25.png)
 
-### Ejemplo 1: Código de la tecla en los LEDs
+### Ejemplo 1: Código de las teclas en los LEDs
 
 (TODO)
 
