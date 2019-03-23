@@ -23,6 +23,8 @@
     * [Ejemplo 9: Movimiento del LED arriba y abajo](#ejemplo-9-movimiento-del-led-arriba-y-abajo)
   * [Leyendo tres teclas aisladas](#leyendo-tres-teclas-aisladas)
     * [Ejemplo 10: Selector de 8 elementos](#ejemplo-10-selector-de-8-elementos)
+* [Controlador de teclado matricial](https://github.com/Obijuan/FPGA-keyboard/wiki/Teclado-num%C3%A9rico-USB-Jelly-Comb#controlador-de-teclado-matricial)
+
 
 ## Introducción
 
@@ -328,6 +330,7 @@ En este vídeo se muestra su funcionamiento. ¡Es adictivo! :-)
 Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el **teclado completo** usando el **controlador final**. La **conexión** entre el teclado y la **Alhambra-II** se muestra en esta figura. Usamos una cinta de **11 cables**, conectados a los **pines D13-D3** de la FPGA
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
+
 
 
 (TODO)
