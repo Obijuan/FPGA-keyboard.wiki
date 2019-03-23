@@ -331,7 +331,9 @@ Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
 
+El controlador tiene como **entradas** los 5 pines de las **columnas** y como salidas los 6 pines de las **filas**. Las filas se activan secuencialmente y se leen las columnas, para determinar qué tecla está pulsada. El **estado** de la tecla pulsada se indica por la salida **kst**: 1 apretada y 0 no pulsada. Se emite un tic por **kdown** al apretarla y otro por **kup** al soltarla. Cada tecla tiene un **código** diferente, el **keycode**, que sale por **kcode**
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-01.png)
 
 (TODO)
 
