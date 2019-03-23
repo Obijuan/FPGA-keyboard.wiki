@@ -335,12 +335,9 @@ El controlador tiene como **entradas** los 5 pines de las **columnas** y como sa
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-01.png)
 
+En esta imagen se muestran los **códigos** (keycodes) de las teclas. Los códigos de los números 0 - 9 son el propio número
+
 (TODO)
-
-(Dibujo controlador matricial)  
-  * Pasar bloque a svg
-
-(Keycodes)
 
 (Ejemplo 1: Código de teclas en los LEDs)  
 
