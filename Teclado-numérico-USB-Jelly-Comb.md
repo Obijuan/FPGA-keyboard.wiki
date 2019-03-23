@@ -323,7 +323,9 @@ En este vídeo se muestra su funcionamiento. ¡Es adictivo! :-)
 
 [![Click to see the youtube video](http://img.youtube.com/vi/J-w1B5X_KIw/0.jpg)](https://www.youtube.com/watch?v=J-w1B5X_KIw)
 
-(TODO)
+## Controlador de teclado matricial
+
+Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el **teclado completo** usando el **controlador final**. La **conexión** entre el teclado y la **Alhambra-II** se muestra en esta figura. Usamos una cinta de **11 cables**, conectados a los **pines D13-D3** de la FPGA
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-Alhambra-II.png)
 
