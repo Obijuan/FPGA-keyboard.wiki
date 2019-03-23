@@ -354,7 +354,8 @@ Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el
 (Ejemplo 7: Teclas 0-9 en 7 segmentos)  
 
 (Ejemplo 8: Consola. Envío por puerto serie)
- 
+
+(Ejemplo 9: Calculadora de 1 dígito) 
 
 https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
 
