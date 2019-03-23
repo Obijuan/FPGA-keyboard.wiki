@@ -335,7 +335,8 @@ Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el
 
 (TODO)
 
-(Dibujo controlador matricial)
+(Dibujo controlador matricial)  
+  * Pasar bloque a svg
 
 (Keycodes)
 
