@@ -24,7 +24,7 @@
   * [Leyendo tres teclas aisladas](#leyendo-tres-teclas-aisladas)
     * [Ejemplo 10: Selector de 8 elementos](#ejemplo-10-selector-de-8-elementos)
 * [Controlador de teclado matricial](https://github.com/Obijuan/FPGA-keyboard/wiki/Teclado-num%C3%A9rico-USB-Jelly-Comb#controlador-de-teclado-matricial)
-  * [Ejemplo 1: Código de la tecla en los LEDs](#ejemplo-1-c%C3%B3digo-de-la-tecla-en-los-leds)
+  * [Ejemplo 1: Código de la teclas en los LEDs](#ejemplo-1-c%C3%B3digo-de-la-teclas-en-los-leds)
 
 ## Introducción
 
