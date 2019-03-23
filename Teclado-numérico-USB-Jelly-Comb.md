@@ -337,6 +337,8 @@ El controlador tiene como **entradas** los 5 pines de las **columnas** y como sa
 
 En esta imagen se muestran los **códigos** (keycodes) de las teclas. Los códigos de los números 0 - 9 son el propio número
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-25.png)
+
 (TODO)
 
 (Ejemplo 1: Código de teclas en los LEDs)  
@@ -363,4 +365,4 @@ https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/exa
 
 https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/blocks/Varios/Teclados
 
-![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-25.png)
+
