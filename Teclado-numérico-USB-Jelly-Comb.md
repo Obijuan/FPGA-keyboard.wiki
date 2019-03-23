@@ -335,6 +335,27 @@ Ya sabemos manejas las **teclas** de forma aislada. Ahora aprenderemos a usar el
 
 (TODO)
 
+(Dibujo controlador matricial)
+
+(Keycodes)
+
+(Ejemplo 1: Código de teclas en los LEDs)  
+
+(Ejemplo 2: Feedback sonoro al pulsar)  
+
+(Ejemplo 3: Pitido al pulsar y soltar)  
+
+(Ejemplo 4: Detectando una tecla)  
+
+(Ejemplo 5: Movimiento de leds con 2 teclas)
+
+(Ejemplo 6: selección de números)
+
+(Ejemplo 7: Teclas 0-9 en 7 segmentos)  
+
+(Ejemplo 8: Consola. Envío por puerto serie)
+ 
+
 https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
 
 https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/examples/Teclado
