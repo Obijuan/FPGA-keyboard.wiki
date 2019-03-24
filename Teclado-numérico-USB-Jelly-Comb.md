@@ -347,8 +347,12 @@ En este ejemplo mostramos en los **8 LEDs** de la Alhambra II el **código de la
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-02.png)
 
-(Escenario)  
-(Circuito)  
+Este es el **circuito**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-03.png)
+
+En este **vídeo** se muestra en acción
+
 (Vídeo)  
 
 (TODO)
