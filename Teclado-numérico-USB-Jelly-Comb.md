@@ -343,6 +343,12 @@ En esta imagen se muestran los **códigos** (keycodes) de las teclas. Los códig
 
 ### Ejemplo 1: Código de las teclas en los LEDs
 
+En este ejemplo mostramos en los **8 LEDs** de la Alhambra II el **código de la tecla apretada**, y en un **LED externo** el estado de la tecla: pulsada o no pulsada. El escenario es el siguiente:
+
+(Escenario)  
+(Circuito)  
+(Vídeo)  
+
 (TODO)
 
 
