@@ -353,7 +353,7 @@ Este es el **circuito**
 
 En este **vídeo** se muestra en acción
 
-(Vídeo)  
+[![Click to see the youtube video](http://img.youtube.com/vi/kvpM_2Ztlwc/0.jpg)](https://www.youtube.com/watch?v=kvpM_2Ztlwc)
 
 (TODO)
 
