@@ -348,7 +348,7 @@ En este ejemplo mostramos en los **8 LEDs** de la Alhambra II el **código de la
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-02.png)
 
-Este es el **circuito**
+Este es el **circuito**: [matrix-ej-02.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-ej-02.ice)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-03.png)
 
@@ -357,6 +357,8 @@ En este **vídeo** se muestra en acción. Se aprietan todas las teclas. En los L
 [![Click to see the youtube video](http://img.youtube.com/vi/kvpM_2Ztlwc/0.jpg)](https://www.youtube.com/watch?v=kvpM_2Ztlwc)
 
 ### Ejemplo 2: Feedback sonoro al apretar una tecla
+
+
 
 (TODO)
 
