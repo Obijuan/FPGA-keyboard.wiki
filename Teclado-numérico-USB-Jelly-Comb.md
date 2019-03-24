@@ -25,6 +25,7 @@
     * [Ejemplo 10: Selector de 8 elementos](#ejemplo-10-selector-de-8-elementos)
 * [Controlador de teclado matricial](https://github.com/Obijuan/FPGA-keyboard/wiki/Teclado-num%C3%A9rico-USB-Jelly-Comb#controlador-de-teclado-matricial)
   * [Ejemplo 1: Código de la teclas en los LEDs](#ejemplo-1-c%C3%B3digo-de-las-teclas-en-los-leds)
+  * [Ejemplo 2: Feedback sonoro al apretar una tecla](h#ejemplo-2-feedback-sonoro-al-apretar-una-tecla)
 
 ## Introducción
 
