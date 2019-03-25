@@ -366,6 +366,10 @@ En el circuito sólo tenemos que añadir el componente **Beep**, que está en el
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-05.png)
 
+[![Click to see the youtube video](http://img.youtube.com/vi/ChqYOwIqK6U/0.jpg)](https://www.youtube.com/watch?v=ChqYOwIqK6U)
+
+
+
 (TODO)
 
 (Ejemplo 3: Pitido al pulsar y soltar)  
