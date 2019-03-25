@@ -27,6 +27,7 @@
   * [Ejemplo 1: Código de la teclas en los LEDs](#ejemplo-1-c%C3%B3digo-de-las-teclas-en-los-leds)
   * [Ejemplo 2: Feedback sonoro al apretar una tecla](#ejemplo-2-feedback-sonoro-al-apretar-una-tecla)
   * [Ejemplo 3: Pitido al pulsar y soltar](#ejemplo-3-pitido-al-pulsar-y-soltar)
+  * [Ejemplo 4: Detectando una tecla](#ejemplo-4-detectando-una-tecla)
 
 ## Introducción
 
