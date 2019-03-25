@@ -381,11 +381,9 @@ El escenario es el mismo que el del ejemplo anterior. En este **vídeo** se mues
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ns8h2Tpm9Ns/0.jpg)](https://www.youtube.com/watch?v=ns8h2Tpm9Ns)
 
-
+### Ejemplo 4: Detectando una tecla
 
 (TODO)
-
-(Ejemplo 4: Detectando una tecla)  
 
 (Ejemplo 5: Movimiento de leds con 2 teclas)
 
