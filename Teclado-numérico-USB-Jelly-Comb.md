@@ -362,6 +362,10 @@ Añadiremos un **feedback sonoro** para que suene un **tono** cada vez que se ap
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-04.png)
 
+En el circuito sólo tenemos que añadir el componente **Beep**, que está en el **menú Varios/Accesorios** de la colección **Jedi**, y conectar su entrada a la salida **kdown** del controlador de teclado. Cada vez que se pulsa una tecla se emite un **tic** por este pin, lo que genera un sonido 
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-05.png)
+
 (TODO)
 
 (Ejemplo 3: Pitido al pulsar y soltar)  
