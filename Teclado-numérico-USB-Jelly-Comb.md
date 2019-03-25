@@ -368,11 +368,9 @@ En el circuito sólo tenemos que añadir el componente **Beep**, que está en el
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ChqYOwIqK6U/0.jpg)](https://www.youtube.com/watch?v=ChqYOwIqK6U)
 
-
+### Ejemplo 3: Pitido al pulsar y soltar
 
 (TODO)
-
-(Ejemplo 3: Pitido al pulsar y soltar)  
 
 (Ejemplo 4: Detectando una tecla)  
 
