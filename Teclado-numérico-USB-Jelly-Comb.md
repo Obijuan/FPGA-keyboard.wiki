@@ -373,6 +373,10 @@ En este **vídeo** lo vemos en funcionamiento. Se pulsan **todas** las teclas
 
 ### Ejemplo 3: Pitido al pulsar y soltar
 
+Para emitir un **pitido al soltar la tecla** sólo hay que conectar otro componente **Beep** a la salida **kup** del controlador. En este ejemplo se emiten pitidos de diferentes tonos al **pulsar** y al **liberar** las teclas. Mediante una **puerta OR** se llevan los tonos a un único **zumbador**
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-06.png)
+
 (TODO)
 
 (Ejemplo 4: Detectando una tecla)  
