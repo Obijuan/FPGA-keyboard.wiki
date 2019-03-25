@@ -377,6 +377,8 @@ Para emitir un **pitido al soltar la tecla** sólo hay que conectar otro compone
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-06.png)
 
+[![Click to see the youtube video](http://img.youtube.com/vi/ns8h2Tpm9Ns/0.jpg)](https://www.youtube.com/watch?v=ns8h2Tpm9Ns)
+
 (TODO)
 
 (Ejemplo 4: Detectando una tecla)  
