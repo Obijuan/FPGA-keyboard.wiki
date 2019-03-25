@@ -358,7 +358,9 @@ En este **vídeo** se muestra en acción. Se aprietan todas las teclas. En los L
 
 ### Ejemplo 2: Feedback sonoro al apretar una tecla
 
+Añadiremos un **feedback sonoro** para que suene un **tono** cada vez que se apriete **cualquier tecla**. En el escenario colocamos un **zumbador**, conectado a la **salida D1**:
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-04.png)
 
 (TODO)
 
