@@ -388,6 +388,8 @@ Para **detectar** la pulsación de una tecla determinada, tenemos que usar su **
 
 En este **ejemplo** usamos la tecla **Num Lock** para **cambiar de modo**. En el **modo normal**, el **LED7** está apagado y al pulsar las  teclas suenan con un **tono grave**. Al apretar Num Lock **enciende el LED** y se cambia al **modo alto**, en el que las teclas suenen con un **tono más alto**. Al volver a apretar Num Lock se vuelve al modo normal
 
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-07.png)
+
 (TODO)
 
 (Ejemplo 5: Movimiento de leds con 2 teclas)
