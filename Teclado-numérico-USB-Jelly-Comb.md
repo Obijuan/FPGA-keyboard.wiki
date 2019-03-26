@@ -407,7 +407,11 @@ Haremos el mismo ejemplo que el 9 de teclas aisladas, en el que usamos **dos tec
 [Tecla-backspace-05.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-05.ice)
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-08.png)
 
+En este **vídeo** se muestra en acción. Aunque todas las teclas suenan, sólo el 8 y 2 son los que mueven el LED arriba y abajo respectivamente
 
+[![Click to see the youtube video](http://img.youtube.com/vi/bDImHWJEfHQ/0.jpg)](https://www.youtube.com/watch?v=bDImHWJEfHQ)
+
+### Ejemplo 6: Selección de números
 
 (TODO)
 
