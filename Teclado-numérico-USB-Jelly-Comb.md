@@ -28,6 +28,7 @@
   * [Ejemplo 2: Feedback sonoro al apretar una tecla](#ejemplo-2-feedback-sonoro-al-apretar-una-tecla)
   * [Ejemplo 3: Pitido al pulsar y soltar](#ejemplo-3-pitido-al-pulsar-y-soltar)
   * [Ejemplo 4: Detectando una tecla](#ejemplo-4-detectando-una-tecla)
+  * [Ejemplo 5: Movimiento del LED arriba y abajo](#ejemplo-5-movimiento-del-led-arriba-y-abajo)
 
 ## Introducción
 
