@@ -392,6 +392,10 @@ En este **ejemplo** usamos la tecla **Num Lock** para **cambiar de modo**. En el
 
 Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante el **multiplexor** el tono alto o bajo. En este **vídeo** se muestra en funcionamiento
 
+[![Click to see the youtube video](http://img.youtube.com/vi/CbBRdbDx3CQ/0.jpg)](https://www.youtube.com/watch?v=CbBRdbDx3CQ)
+
+
+
 (TODO)
 
 (Ejemplo 5: Movimiento de leds con 2 teclas)
