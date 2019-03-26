@@ -367,6 +367,8 @@ Añadiremos un **feedback sonoro** para que suene un **tono** cada vez que se ap
 
 En el circuito sólo tenemos que añadir el componente **Beep**, que está en el **menú Varios/Accesorios** de la colección **Jedi**, y conectar su entrada a la salida **kdown** del controlador de teclado. Cada vez que se pulsa una tecla se emite un **tic** por este pin, lo que genera un sonido 
 
+[matrix-ej-02.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-ej-02.ice)
+
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-05.png)
 
 En este **vídeo** lo vemos en funcionamiento. Se pulsan **todas** las teclas
@@ -377,6 +379,8 @@ En este **vídeo** lo vemos en funcionamiento. Se pulsan **todas** las teclas
 
 Para emitir un **pitido al soltar la tecla** sólo hay que conectar otro componente **Beep** a la salida **kup** del controlador. En este ejemplo se emiten pitidos de diferentes tonos al **pulsar** y al **liberar** las teclas. Mediante una **puerta OR** se llevan los tonos a un único **zumbador**
 
+
+[matrix-ej-03.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-ej-03.ice)
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-06.png)
 
 El escenario es el mismo que el del ejemplo anterior. En este **vídeo** se muestra en funcionamiento
@@ -389,6 +393,7 @@ Para **detectar** la pulsación de una tecla determinada, tenemos que usar su **
 
 En este **ejemplo** usamos la tecla **Num Lock** para **cambiar de modo**. En el **modo normal**, el **LED7** está apagado y al pulsar las  teclas suenan con un **tono grave**. Al apretar Num Lock **enciende el LED** y se cambia al **modo alto**, en el que las teclas suenen con un **tono más alto**. Al volver a apretar Num Lock se vuelve al modo normal
 
+[matrix-ej-04.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-ej-04.ice)
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-07.png)
 
 Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante el **multiplexor** el tono alto o bajo. En este **vídeo** se muestra en funcionamiento
@@ -403,9 +408,11 @@ Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante
 
 (Ejemplo 7: Teclas 0-9 en 7 segmentos)  
 
-(Ejemplo 8: Consola. Envío por puerto serie)
+(Ejemplo 8: Calculadora de 1 dígito) 
 
-(Ejemplo 9: Calculadora de 1 dígito) 
+(Ejemplo 9: Consola. Envío por puerto serie)
+
+
 
 https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
 
