@@ -384,6 +384,10 @@ El escenario es el mismo que el del ejemplo anterior. En este **vídeo** se mues
 
 ### Ejemplo 4: Detectando una tecla
 
+Para **detectar** la pulsación de una tecla determinada, tenemos que usar su **código de 5 bits**. Usamos un **comparador** para saber si es el código correcto, y una **puerta AND** para detectar la pulsación de la tecla y el código correcto 
+
+En este **ejemplo** usamos la tecla **Num Lock** para **cambiar de modo**. En el **modo normal**, el **LED7** está apagado y al pulsar las  teclas suenan con un **tono grave**. Al apretar Num Lock **enciende el LED** y se cambia al **modo alto**, en el que las teclas suenen con un **tono más alto**. Al volver a apretar Num Lock se vuelve al modo normal
+
 (TODO)
 
 (Ejemplo 5: Movimiento de leds con 2 teclas)
