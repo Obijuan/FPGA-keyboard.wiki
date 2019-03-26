@@ -412,13 +412,13 @@ En este **vídeo** se muestra en acción. Aunque todas las teclas suenan, sólo 
 
 [![Click to see the youtube video](http://img.youtube.com/vi/bDImHWJEfHQ/0.jpg)](https://www.youtube.com/watch?v=bDImHWJEfHQ)
 
-### Ejemplo 6: Selección de números
+### Ejemplo 6: Mostrando números en el display
 
 (TODO)
 
-(Ejemplo 6: selección de números)
+### Ejemplo 7: Selección de números
 
-(Ejemplo 7: Teclas 0-9 en 7 segmentos)  
+(TODO)
 
 (Ejemplo 8: Calculadora de 1 dígito) 
 
