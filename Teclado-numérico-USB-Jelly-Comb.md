@@ -390,6 +390,8 @@ En este **ejemplo** usamos la tecla **Num Lock** para **cambiar de modo**. En el
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-07.png)
 
+Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante el **multiplexor** el tono alto o bajo. En este **vídeo** se muestra en funcionamiento
+
 (TODO)
 
 (Ejemplo 5: Movimiento de leds con 2 teclas)
