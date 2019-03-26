@@ -402,10 +402,11 @@ Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante
 
 ### Ejemplo 5: Movimiento del LED arriba y abajo
 
-Haremos el mismo ejemplo que el 9 de teclas aisladas, en el que usamos **dos teclas** para **mover el LED arriba y abajo**. Pero en este caso lo hacemos con el **teclado matricial**. Usaremos la **tecla 8** para **subir** y **la 2** para **bajar**, ya que son las que tienen el dibujo de las **flechas**. Para detectarlas tenemos que usar **dos comparadores** con los códigos **0x08** y **0x02** respectivamente
+Haremos el mismo ejemplo que el 9 de teclas aisladas, en el que usamos **dos teclas** para **mover el LED arriba y abajo**. Pero en este caso lo hacemos con el **teclado matricial**. Usaremos la **tecla 8** para **subir** y **la 2** para **bajar**, ya que son las que tienen el dibujo de las **flechas**. Para detectarlas tenemos que usar **dos comparadores** con los códigos **0x08** y **0x02** respectivamente.  Los **tics de detección** los introducimos en las entradas + y - de un **contador** ascendente/descendente 
 
 [Tecla-backspace-05.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/Tecla-backspace-05.ice)
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-08.png)
+
 
 
 (TODO)
