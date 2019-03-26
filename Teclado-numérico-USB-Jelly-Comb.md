@@ -394,11 +394,9 @@ Al apretarse Num Lock, el **biestable T** cambia de estado y selecciona mediante
 
 [![Click to see the youtube video](http://img.youtube.com/vi/CbBRdbDx3CQ/0.jpg)](https://www.youtube.com/watch?v=CbBRdbDx3CQ)
 
-
+### Ejemplo 5: Movimiento del LED arriba y abajo
 
 (TODO)
-
-(Ejemplo 5: Movimiento de leds con 2 teclas)
 
 (Ejemplo 6: selección de números)
 
