@@ -30,6 +30,7 @@
   * [Ejemplo 4: Detectando una tecla](#ejemplo-4-detectando-una-tecla)
   * [Ejemplo 5: Movimiento del LED arriba y abajo](#ejemplo-5-movimiento-del-led-arriba-y-abajo)
   * [Ejemplo 6: Mostrando números en el display](#ejemplo-6-mostrando-n%C3%BAmeros-en-el-display)
+  * [Ejemplo 7: Selección de números](#ejemplo-7-selecci%C3%B3n-de-n%C3%BAmeros)
 
 ## Introducción
 
