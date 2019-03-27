@@ -414,6 +414,10 @@ En este **vídeo** se muestra en acción. Aunque todas las teclas suenan, sólo 
 
 ### Ejemplo 6: Mostrando números en el display
 
+Conectamos un **display de 7** segmentos para visualizar los códigos de las teclas. El **escenario** es el siguiente: 
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-09.png)
+
 (TODO)
 
 ### Ejemplo 7: Selección de números
