@@ -418,6 +418,12 @@ Conectamos un **display de 7** segmentos para visualizar los códigos de las tec
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-09.png)
 
+El **código** de las teclas es de **5 bits**. Nos quedamos sólo con los 4 bits de menor peso, que se capturan en un **registro** con el tic de pulsación de tecla, que está conectado al decodificador para mostrar el número en el display de segmentos
+
+[](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-ej-06.ice)
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-matrix-10.png)
+
 (TODO)
 
 ### Ejemplo 7: Selección de números
