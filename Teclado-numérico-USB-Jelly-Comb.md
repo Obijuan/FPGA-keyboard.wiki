@@ -444,7 +444,10 @@ Usaremos el **teclado** para la **selección** entre varios **programas** o **ca
 
 Inicialmente el **modo** será el primero. Se cambia de un modo a otro mediante la **tecla NumLock**. Cuando está activada, las teclas 8 y 2 funcionan como las flechas arriba y abajo respectivamente
 
-(Circuito)  
+El **circuito** que lo implementa es este:
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-01.png)
+
 (Vídeo)  
 
 (TODO)
