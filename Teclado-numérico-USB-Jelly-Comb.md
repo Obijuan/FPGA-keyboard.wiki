@@ -31,7 +31,8 @@
   * [Ejemplo 5: Movimiento del LED arriba y abajo](#ejemplo-5-movimiento-del-led-arriba-y-abajo)
   * [Ejemplo 6: Mostrando números en el display](#ejemplo-6-mostrando-n%C3%BAmeros-en-el-display)
 * [Aplicaciones](#aplicaciones)
-  *  [Seleccionando canales](#seleccionando-canales)
+  * [Seleccionando canales](#seleccionando-canales)
+  * [Calculadora de un dígito](#calculadora-de-un-d%C3%ADgito)
 
 
 ## Introducción
