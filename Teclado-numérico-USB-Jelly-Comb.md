@@ -448,11 +448,13 @@ El **circuito** que lo implementa es este:
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-01.png)
 
-(Vídeo)  
+Y en este **vídeo** se muestra su funcionamiento. En el **display de 7 segmentos** aparece el canal seleccionado
+
+[![Click to see the youtube video](http://img.youtube.com/vi/OSDUV2FAFMs/0.jpg)](https://www.youtube.com/watch?v=OSDUV2FAFMs)
+ 
+### Calculadora de un dígito
 
 (TODO)
-
-(Ejemplo 8: Calculadora de 1 dígito) 
 
 (Ejemplo 9: Consola. Envío por puerto serie)
 
