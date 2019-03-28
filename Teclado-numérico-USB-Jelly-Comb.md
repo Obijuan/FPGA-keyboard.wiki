@@ -432,7 +432,7 @@ Lo **cargamos** y lo **probamos**. En este **vídeo** se muestra en acción. Al 
 
 ## Aplicaciones
 
-Ahora que ya sabemos manejar el controlador matricial de teclado, vamos a probar algunas aplicaciones sencillas
+Ahora que ya sabemos manejar el **controlador matricial** de teclado, vamos a probar algunas **aplicaciones sencillas**
 
 ### Seleccionando canales
 
