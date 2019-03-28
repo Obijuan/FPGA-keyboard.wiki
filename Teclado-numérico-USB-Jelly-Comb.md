@@ -437,9 +437,15 @@ Ahora que ya sabemos manejar el **controlador matricial** de teclado, vamos a pr
 
 ### Seleccionando canales
 
-(TODO)
+Usaremos el **teclado** para la **selección** entre varios **programas** o **canales**. Esta selección se podrá realizar de **dos formas**:
 
+* **Apretando la tecla** correspondiente al número de canal: **0 - 9**
+* Usando las **flechas arriba** y **abajo** para mover un LED entre 0 - 7 y apretando **ENTER** para la selección
 
+Inicialmente el modo será el primero. Se cambia de un modo a otro mediante la **tecla NumLock**. Cuando está activada, las teclas 8 y 2 funcionan como las flechas arriba y abajo respectivamente
+
+(Circuito)  
+(Vídeo)  
 
 (TODO)
 
