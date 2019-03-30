@@ -463,7 +463,7 @@ El circuito es este: [matrix-app-02-calculator.ice](https://github.com/Obijuan/F
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-02.png)
 
-En este **vídeo** se muestra en funcionamiento
+En este **vídeo** se muestra en funcionamiento. Se hacen las operaciones 1+2, 2+3 y 4+5. Al calcular 7+1 se aprietan más teclas de las necesarias para mostrar lo que ocurre
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7jnxHjxvN70/0.jpg)](https://www.youtube.com/watch?v=7jnxHjxvN70)
 
