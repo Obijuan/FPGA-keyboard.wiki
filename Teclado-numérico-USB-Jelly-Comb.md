@@ -445,7 +445,7 @@ Usaremos el **teclado** para la **selección** entre varios **programas** o **ca
 
 Inicialmente el **modo** será el primero. Se cambia de un modo a otro mediante la **tecla NumLock**. Cuando está activada, las teclas 8 y 2 funcionan como las flechas arriba y abajo respectivamente
 
-El **circuito** que lo implementa es este:
+El **circuito** que lo implementa es este: [matrix-app-01.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-01.ice)
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-01.png)
 
@@ -454,6 +454,18 @@ Y en este **vídeo** se muestra su funcionamiento. En el **display de 7 segmento
 [![Click to see the youtube video](http://img.youtube.com/vi/OSDUV2FAFMs/0.jpg)](https://www.youtube.com/watch?v=OSDUV2FAFMs)
  
 ### Calculadora de un dígito
+
+Haremos una calculadora muy sencilla, para sumar **números de un dígito** y mostrar el **resultado** en el **display de 7 segmentos**. Usaremos la **notación polaca inversa**. Por ejemplo, para hacer la operación **2 + 3** tenemos que apretar el **2**, luego el **3** y finalmente la **tecla +**
+
+Sólo se aceptan **teclas válidas** en cada momento. Así, las **dos primeras teclas** que se deben apretar son **numéricas**. Cualquier otra se ignorará. La **tercera** debe ser el **+**. Si se aprieta  otra se ignora, y el resultado no se calcula hasta que se apriete el +
+
+El circuito es este: []()
+
+(Screenshot)
+
+(Vídeo)
+
+
 
 (TODO)
 
