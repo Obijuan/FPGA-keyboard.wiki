@@ -461,7 +461,9 @@ Sólo se aceptan **teclas válidas** en cada momento. Así, las **dos primeras t
 
 El circuito es este: [matrix-app-02-calculator.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-02-calculator.ice)
 
-(Screenshot)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-02.png)
+
+En este **vídeo** se muestra en funcionamiento
 
 (Vídeo)
 
