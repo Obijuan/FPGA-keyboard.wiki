@@ -465,9 +465,7 @@ El circuito es este: [matrix-app-02-calculator.ice](https://github.com/Obijuan/F
 
 En este **vídeo** se muestra en funcionamiento
 
-(Vídeo)
-
-
+[![Click to see the youtube video](http://img.youtube.com/vi/7jnxHjxvN70/0.jpg)](https://www.youtube.com/watch?v=7jnxHjxvN70)
 
 (TODO)
 
