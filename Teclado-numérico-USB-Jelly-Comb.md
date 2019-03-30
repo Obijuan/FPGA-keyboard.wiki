@@ -459,7 +459,7 @@ Haremos una calculadora muy sencilla, para sumar **números de un dígito** y mo
 
 Sólo se aceptan **teclas válidas** en cada momento. Así, las **dos primeras teclas** que se deben apretar son **numéricas**. Cualquier otra se ignorará. La **tercera** debe ser el **+**. Si se aprieta  otra se ignora, y el resultado no se calcula hasta que se apriete el +
 
-El circuito es este: []()
+El circuito es este: [matrix-app-02-calculator.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-02-calculator.ice)
 
 (Screenshot)
 
