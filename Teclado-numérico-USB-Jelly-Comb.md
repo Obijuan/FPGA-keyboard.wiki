@@ -482,6 +482,10 @@ En este **vídeo** se muestra en acción:
 
 [![Click to see the youtube video](http://img.youtube.com/vi/ia5OGJ10mm0/0.jpg)](https://www.youtube.com/watch?v=ia5OGJ10mm0)
 
+Y como no podia ser de otra manera, no he podido evitar tocar la **marcha imperial**
+
+
+
 (TODO)
 
 (Ejemplo 9: Consola. Envío por puerto serie)
