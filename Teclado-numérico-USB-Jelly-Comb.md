@@ -480,7 +480,7 @@ El componente principal es el **generador de notas**, que se le pasa un divisor 
 
 En este **vídeo** se muestra en acción: 
 
-Screenshot)
+[![Click to see the youtube video](http://img.youtube.com/vi/ia5OGJ10mm0/0.jpg)](https://www.youtube.com/watch?v=ia5OGJ10mm0)
 
 (TODO)
 
