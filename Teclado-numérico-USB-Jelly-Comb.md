@@ -467,6 +467,14 @@ En este **vídeo** se muestra en funcionamiento. Se hacen las operaciones 1+2, 2
 
 [![Click to see the youtube video](http://img.youtube.com/vi/7jnxHjxvN70/0.jpg)](https://www.youtube.com/watch?v=7jnxHjxvN70)
 
+### Órgano electrónico
+
+Una **aplicación** clásica de los teclados es hacer un **órgano digital** :-)  Se usan las **teclas 1-9** para tocas las notas. Con la tecla **numlock** se activa la octava superior, y al apretarla se vuelve a la octava anterior. Además se muestra en el 7 segmentos la tecla que se está apretando
+
+El funcionamiento es como lo órganos clásicos: la nota **dura lo mismo** que la pulsación de la tecla. El **circuito** es el siguiente:
+
+(Screenshot)
+
 (TODO)
 
 (Ejemplo 9: Consola. Envío por puerto serie)
