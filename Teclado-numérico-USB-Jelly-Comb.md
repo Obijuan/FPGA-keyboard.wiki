@@ -476,7 +476,11 @@ El funcionamiento es como lo órganos clásicos: la nota **dura lo mismo** que l
 
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-03.png)
 
-(Screenshot)
+El componente principal es el **generador de notas**, que se le pasa un divisor de **16 bits** y genera la señal cuadrada de la frecuencia especificada. Mediante una **memoria** se hace la correspondencia entre el código de la tecla y la nota
+
+En este **vídeo** se muestra en acción: 
+
+Screenshot)
 
 (TODO)
 
