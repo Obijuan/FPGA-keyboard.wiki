@@ -34,6 +34,7 @@
   * [Seleccionando canales](#seleccionando-canales)
   * [Calculadora de un dígito](#calculadora-de-un-d%C3%ADgito)
   * [Órgano electrónico](#organo-electr%C3%B3nico)
+  * [Combinación secreta](#combinaci%C3%B3n-secreta)
 
 
 ## Introducción
