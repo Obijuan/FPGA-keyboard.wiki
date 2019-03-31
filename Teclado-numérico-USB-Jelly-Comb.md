@@ -33,7 +33,7 @@
 * [Aplicaciones](#aplicaciones)
   * [Seleccionando canales](#seleccionando-canales)
   * [Calculadora de un dígito](#calculadora-de-un-d%C3%ADgito)
-  * [Órgano electrónico](#%C3%93rgano-electr%C3%B3nico)
+  * [Órgano electrónico](#organo-electr%C3%B3nico)
 
 
 ## Introducción
