@@ -35,6 +35,7 @@
   * [Calculadora de un dígito](#calculadora-de-un-d%C3%ADgito)
   * [Órgano electrónico](#organo-electr%C3%B3nico)
   * [Control de acceso](#control-de-acceso)
+  * [Consola serie](#consola-serie)
 
 
 ## Introducción
