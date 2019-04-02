@@ -520,7 +520,7 @@ Cada vez que se pulsa una tecla se convierte su código en el **carácter ASCII*
 
 En este **vídeo** vemos su funcionamiento. El teclado está junto al **terminal serie** del PC (GTKterm) donde se muestra todo lo tecleado
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/xTKSQj8sTTI/0.jpg)](https://www.youtube.com/watch?v=xTKSQj8sTTI)
 
 ## Más información sobre teclados matriciales
 
