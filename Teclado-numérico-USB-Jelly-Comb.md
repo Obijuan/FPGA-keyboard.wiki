@@ -487,7 +487,7 @@ Y como no podia ser de otra manera, no he podido evitar tocar la **marcha imperi
 
 [![Click to see the youtube video](http://img.youtube.com/vi/cT7DrgvBubo/0.jpg)](https://www.youtube.com/watch?v=cT7DrgvBubo)
 
-### Combinación secreta
+### Control de acceso
 
 (TODO)
 
