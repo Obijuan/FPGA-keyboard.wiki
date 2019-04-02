@@ -518,7 +518,7 @@ Fichero: [matrix-app-05-consola.ice](https://github.com/Obijuan/FPGA-keyboard/ra
 
 Cada vez que se pulsa una tecla se convierte su código en el **carácter ASCII** correspondiente, usando **una memoria**. La tecla **Numlock** se usa para cambiar el **modo**: letras o números. El código de la tecla se muestra por el display de 7 segmentos
 
-En este circuito lo vemos en acción junto a lo recibo en el terminal serie del PC (GTKterm)
+En este **vídeo** vemos su funcionamiento. El teclado está junto al **terminal serie** del PC (GTKterm) donde se muestra todo lo tecleado
 
 (Vídeo)
 
