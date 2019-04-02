@@ -503,7 +503,7 @@ Se usan **4 registros** conectados en cascada para el almacenamiento de los **d�
 
 En este **vídeo** se muestra en funcionamiento
 
-(Vídeo)
+[![Click to see the youtube video](http://img.youtube.com/vi/CulgcF5UY2k/0.jpg)](https://www.youtube.com/watch?v=CulgcF5UY2k)
 
 (TODO)
 
