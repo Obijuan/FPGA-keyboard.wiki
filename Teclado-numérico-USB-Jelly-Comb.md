@@ -489,6 +489,20 @@ Y como no podia ser de otra manera, no he podido evitar tocar la **marcha imperi
 
 ### Control de acceso
 
+Usaremos **el teclado** para introducir un **código de 4 dígitos** y abrir una puerta (o una caja fuerte), que simularemos con un **servo**. El **escenario** es el mismo de siempre, pero añadiendo el servo:
+
+(Escenario)
+
+La puerta se abrirá automáticamente al introducir el **cuarto dígito**, si la clave es correcta. Con la **tecla Backspace** se cierra la puerta y se **inicializa** el circuito. Una vez abierta la puerta, las teclas se desactivarán. El **circuito** es el siguiente:
+
+(Screenshot circuit)
+
+Se usan **4 registros** conectados en cascada para el almacenamiento de los **dígitos** introducidos por el usuario, en orden. Mediante un **contador** sabemos qué dígito es el introducido. Mediante un **comparador de 16 bits** comprobamos si los 4 dígitos son los correctos. La **clave** establecida para la apertura es: **1478**
+
+En este **vídeo** se muestra en funcionamiento
+
+(Vídeo)
+
 (TODO)
 
 (Ejemplo 9: Consola. Envío por puerto serie)
