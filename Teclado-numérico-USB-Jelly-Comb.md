@@ -501,13 +501,12 @@ La puerta se abrirá automáticamente al introducir el **cuarto dígito**, si la
 
 Se usan **4 registros** conectados en cascada para el almacenamiento de los **dígitos** introducidos por el usuario, en orden. Mediante un **contador** sabemos qué dígito es el introducido. Mediante un **comparador de 16 bits** comprobamos si los 4 dígitos son los correctos. La **clave** establecida para la apertura es: **1478**
 
-En este **vídeo** se muestra en funcionamiento
+En este **vídeo** se muestra en funcionamiento. Primero se teclean códigos aleatorios. La puerta no se abre. Luego se hace reset (Backspace) y se introduce la clave correcta. Se abre. El teclado se deshabilita. Se hace reset para cerrar la puerta y se prueba más veces
 
 [![Click to see the youtube video](http://img.youtube.com/vi/CulgcF5UY2k/0.jpg)](https://www.youtube.com/watch?v=CulgcF5UY2k)
 
-(TODO)
+### Consola serie
 
-(Ejemplo 9: Consola. Envío por puerto serie)
 
 
 
