@@ -510,13 +510,20 @@ En este **vídeo** se muestra en funcionamiento. Primero se teclean códigos ale
 
 ### Consola serie
 
+Como último ejemplo de aplicación del teclado, vamos a hacer una **consola serie**: las teclas se envían por el **puerto** serie al **PC**. Con la tecla **Numlock** cambiamos entre **numeros** y **letras**. Este es el circuito:
 
+Fichero: [matrix-app-05-consola.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-05-consola.ice)
 
+(Screenshot circuito)
 
-https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
+(Descripción circuito)
 
-https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/examples/Teclado
+(Vídeo)
 
-https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/blocks/Varios/Teclados
+## Más información sobre teclados matriciales
+
+* https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
+* https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/examples/Teclado
+* https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/blocks/Varios/Teclados
 
 
