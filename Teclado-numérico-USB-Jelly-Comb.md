@@ -491,7 +491,7 @@ Y como no podia ser de otra manera, no he podido evitar tocar la **marcha imperi
 
 Usaremos **el teclado** para introducir un **código de 4 dígitos** y abrir una puerta (o una caja fuerte), que simularemos con un **servo**. El **escenario** es el mismo de siempre, pero añadiendo el servo:
 
-(Escenario)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-04.png)
 
 La puerta se abrirá automáticamente al introducir el **cuarto dígito**, si la clave es correcta. Con la **tecla Backspace** se cierra la puerta y se **inicializa** el circuito. Una vez abierta la puerta, las teclas se desactivarán. El **circuito** es el siguiente:
 
