@@ -514,9 +514,11 @@ Como último ejemplo de aplicación del teclado, vamos a hacer una **consola ser
 
 Fichero: [matrix-app-05-consola.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-05-consola.ice)
 
-(Screenshot circuito)
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-06.png)
 
-(Descripción circuito)
+Cada vez que se pulsa una tecla se convierte su código en el **carácter ASCII** correspondiente, usando **una memoria**. La tecla **Numlock** se usa para cambiar el **modo**: letras o números. El código de la tecla se muestra por el display de 7 segmentos
+
+En este circuito lo vemos en acción junto a lo recibo en el terminal serie del PC (GTKterm)
 
 (Vídeo)
 
