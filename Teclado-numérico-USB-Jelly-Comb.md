@@ -495,7 +495,9 @@ Usaremos **el teclado** para introducir un **código de 4 dígitos** y abrir una
 
 La puerta se abrirá automáticamente al introducir el **cuarto dígito**, si la clave es correcta. Con la **tecla Backspace** se cierra la puerta y se **inicializa** el circuito. Una vez abierta la puerta, las teclas se desactivarán. El **circuito** es el siguiente:
 
-(Screenshot circuit)
+* Fichero: [matrix-app-04-control-access.ice](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/examples/matrix-app-04-control-access.ice)
+
+![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/key-app-05.png)
 
 Se usan **4 registros** conectados en cascada para el almacenamiento de los **dígitos** introducidos por el usuario, en orden. Mediante un **contador** sabemos qué dígito es el introducido. Mediante un **comparador de 16 bits** comprobamos si los 4 dígitos son los correctos. La **clave** establecida para la apertura es: **1478**
 
