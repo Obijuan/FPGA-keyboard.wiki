@@ -40,6 +40,9 @@
   * [Órgano electrónico](#organo-electr%C3%B3nico)
   * [Control de acceso](#control-de-acceso)
   * [Consola serie](#consola-serie)
+* [Autor](#autor)
+* [Licencia](#licencia)
+* [Enlaces](#enlaces)
 
 
 ## Introducción
@@ -536,7 +539,9 @@ En este **vídeo** vemos su funcionamiento. El teclado está junto al **terminal
 
 ![](https://github.com/Obijuan/digital-electronics-with-open-FPGAs-tutorial/raw/master/wiki/portada/attribution-share-alike-creative-commons-license.png)
 
-## Más información sobre teclados matriciales
+## Enlaces
+
+Más información sobre teclados matriciales
 
 * https://groups.google.com/forum/#!msg/fpga-wars-explorando-el-lado-libre/DFjgubcV5mw/DbYXDj18BwAJ
 * https://github.com/Obijuan/Academia-Jedi-Hw/tree/master/Academia-Jedi-Futuro/examples/Teclado
