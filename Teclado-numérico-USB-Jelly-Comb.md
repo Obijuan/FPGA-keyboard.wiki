@@ -1,5 +1,9 @@
 ![](https://github.com/Obijuan/FPGA-keyboard/raw/master/wiki/jelly-keyboard/jelly-usb-24.jpg)
 
+# Colección
+
+[Colection-Jedi-v1.2.0.zip](https://github.com/FPGAwars/Collection-Jedi/archive/v1.2.0.zip): Colección con los bloques usados en esta documentación 
+
 ## Contenido
 
 * [Introducción](#introducci%C3%B3n)
